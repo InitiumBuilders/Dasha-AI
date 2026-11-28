@@ -2,7 +2,7 @@
   "seen": {
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": -1
+      "net": 6
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -225,5 +225,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-11-28T19:45:17.697Z"
+  "updated": "2026-11-28T20:15:17.767Z"
 }
