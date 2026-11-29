@@ -2,11 +2,11 @@
   "seen": {
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": 0
+      "net": -5
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 6
+      "net": 1
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -230,5 +230,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-11-29T19:45:17.828Z"
+  "updated": "2026-11-29T20:15:17.750Z"
 }
