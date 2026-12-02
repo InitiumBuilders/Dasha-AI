@@ -66,11 +66,11 @@
     },
     "kwvg-core-oct26": {
       "passing": true,
-      "net": 422
+      "net": 421
     },
     "dashcentral-operations4": {
       "passing": false,
-      "net": 252
+      "net": 251
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
@@ -235,5 +235,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-12-02T16:15:17.848Z"
+  "updated": "2026-12-02T16:45:17.851Z"
 }
