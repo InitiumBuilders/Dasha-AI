@@ -30,15 +30,15 @@
     },
     "DashDaoCenterNovDec2026": {
       "passing": false,
-      "net": 179
+      "net": 187
     },
     "Dash-Stars-Ecosystem-Visibility-Pilot": {
       "passing": false,
-      "net": -38
+      "net": -30
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 188
+      "net": 180
     },
     "Dash-APAC-November-December": {
       "passing": true,
@@ -46,23 +46,23 @@
     },
     "c2pool-daemonless-delivered": {
       "passing": false,
-      "net": 180
+      "net": 172
     },
     "Optional-Content-Control": {
       "passing": false,
-      "net": 185
+      "net": 177
     },
     "Dash-Mass-Organic-Content-Attraction": {
       "passing": false,
-      "net": 183
+      "net": 191
     },
     "dash-intents": {
       "passing": false,
-      "net": 71
+      "net": 79
     },
     "APAC-BizDev-HK-China-SG-Nov-Dec-26": {
       "passing": true,
-      "net": 445
+      "net": 453
     },
     "kwvg-core-oct26": {
       "passing": true,
@@ -70,27 +70,27 @@
     },
     "dashcentral-operations4": {
       "passing": false,
-      "net": 239
+      "net": 231
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 454
+      "net": 462
     },
     "Dash-Pay-name-registration-rules": {
       "passing": true,
-      "net": 353
+      "net": 345
     },
     "DashDaoGrowthEngine": {
       "passing": false,
-      "net": 49
+      "net": 57
     },
     "vulnerability-disclosure-compensation": {
       "passing": true,
-      "net": 432
+      "net": 424
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 226
+      "net": 234
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
@@ -106,7 +106,7 @@
     },
     "dash-growth-marketing-budget": {
       "passing": true,
-      "net": 387
+      "net": 379
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
@@ -235,5 +235,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-12-03T09:45:17.754Z"
+  "updated": "2026-12-03T10:15:17.732Z"
 }
