@@ -6,23 +6,23 @@
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": -4
+      "net": 0
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 9
+      "net": 13
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -35
+      "net": -39
     },
     "fly-coins": {
       "passing": false,
-      "net": 26
+      "net": 30
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 26
+      "net": 22
     },
     "burn-500-dash": {
       "passing": false,
@@ -235,5 +235,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-12-03T14:15:18.001Z"
+  "updated": "2026-12-03T14:45:17.761Z"
 }
