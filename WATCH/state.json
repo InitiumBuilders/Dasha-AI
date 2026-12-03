@@ -78,7 +78,7 @@
     },
     "Dash-Pay-name-registration-rules": {
       "passing": true,
-      "net": 321
+      "net": 320
     },
     "DashDaoGrowthEngine": {
       "passing": false,
@@ -102,7 +102,7 @@
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 179
+      "net": 178
     },
     "dash-growth-marketing-budget": {
       "passing": true,
@@ -235,5 +235,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 10,
-  "updated": "2026-12-03T13:45:17.823Z"
+  "updated": "2026-12-03T14:15:18.001Z"
 }
