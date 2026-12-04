@@ -84,10 +84,6 @@
       "passing": false,
       "net": 81
     },
-    "vulnerability-disclosure-compensation": {
-      "passing": true,
-      "net": 400
-    },
     "dash-growth-q4-2026": {
       "passing": false,
       "net": 258
@@ -234,6 +230,6 @@
     "new:BizDev-HK-China-SG-Thailand-Dec-Feb": "2026-12-02T07:15:21.424Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 10,
-  "updated": "2026-12-04T06:15:17.739Z"
+  "lastPassingCount": 9,
+  "updated": "2026-12-04T06:45:17.759Z"
 }
