@@ -42,7 +42,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": true,
-      "net": 435
+      "net": 427
     },
     "c2pool-daemonless-delivered": {
       "passing": false,
@@ -70,15 +70,15 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 486
+      "net": 478
     },
     "Dash-Pay-name-registration-rules": {
-      "passing": true,
-      "net": 320
+      "passing": false,
+      "net": 312
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 258
+      "net": 266
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
@@ -90,7 +90,7 @@
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 178
+      "net": 170
     },
     "dash-growth-marketing-budget": {
       "passing": true,
@@ -219,9 +219,10 @@
     "new:DashEVM-Smart-Contract-Sidechain": "2026-11-22T06:45:22.456Z",
     "new:c2pool-daemonless-dash": "2026-11-23T21:15:31.763Z",
     "new:Ulput_evolite_nft_marketplace_Dec_Jan": "2026-11-29T09:15:23.174Z",
-    "new:BizDev-HK-China-SG-Thailand-Dec-Feb": "2026-12-02T07:15:21.424Z"
+    "new:BizDev-HK-China-SG-Thailand-Dec-Feb": "2026-12-02T07:15:21.424Z",
+    "flip:Dash-Pay-name-registration-rules:out:2592096": "2026-12-04T21:45:17.762Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 8,
-  "updated": "2026-12-04T21:15:17.844Z"
+  "lastPassingCount": 7,
+  "updated": "2026-12-04T21:45:17.762Z"
 }
