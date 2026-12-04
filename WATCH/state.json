@@ -60,10 +60,6 @@
       "passing": false,
       "net": 103
     },
-    "APAC-BizDev-HK-China-SG-Nov-Dec-26": {
-      "passing": true,
-      "net": 477
-    },
     "kwvg-core-oct26": {
       "passing": true,
       "net": 421
@@ -226,6 +222,6 @@
     "new:BizDev-HK-China-SG-Thailand-Dec-Feb": "2026-12-02T07:15:21.424Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 9,
-  "updated": "2026-12-04T20:15:17.807Z"
+  "lastPassingCount": 8,
+  "updated": "2026-12-04T20:45:17.735Z"
 }
