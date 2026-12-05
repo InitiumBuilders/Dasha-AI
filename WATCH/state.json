@@ -42,11 +42,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": true,
-      "net": 423
-    },
-    "c2pool-daemonless-delivered": {
-      "passing": false,
-      "net": 148
+      "net": 415
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -70,15 +66,15 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 474
+      "net": 466
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
-      "net": 308
+      "net": 300
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 270
+      "net": 278
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
@@ -90,7 +86,7 @@
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 166
+      "net": 158
     },
     "dash-growth-marketing-budget": {
       "passing": true,
@@ -224,5 +220,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-04T23:45:17.689Z"
+  "updated": "2026-12-05T00:15:17.759Z"
 }
