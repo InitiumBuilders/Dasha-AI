@@ -48,10 +48,6 @@
       "passing": false,
       "net": 153
     },
-    "Dash-Mass-Organic-Content-Attraction": {
-      "passing": false,
-      "net": 215
-    },
     "dash-intents": {
       "passing": false,
       "net": 103
@@ -220,5 +216,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-05T00:45:17.844Z"
+  "updated": "2026-12-05T01:15:17.671Z"
 }
