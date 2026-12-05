@@ -1,5 +1,9 @@
 {
   "seen": {
+    "1-DSHSTL-FieldSales_EfficiencyEngine": {
+      "passing": false,
+      "net": 0
+    },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
       "net": -7
@@ -204,9 +208,10 @@
     "new:c2pool-daemonless-dash": "2026-11-23T21:15:31.763Z",
     "new:Ulput_evolite_nft_marketplace_Dec_Jan": "2026-11-29T09:15:23.174Z",
     "new:BizDev-HK-China-SG-Thailand-Dec-Feb": "2026-12-02T07:15:21.424Z",
-    "flip:Dash-Pay-name-registration-rules:out:2592096": "2026-12-04T21:45:17.762Z"
+    "flip:Dash-Pay-name-registration-rules:out:2592096": "2026-12-04T21:45:17.762Z",
+    "new:1-DSHSTL-FieldSales_EfficiencyEngine": "2026-12-05T20:45:24.183Z"
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-05T20:15:17.706Z"
+  "updated": "2026-12-05T20:45:24.183Z"
 }
