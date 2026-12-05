@@ -28,10 +28,6 @@
       "passing": false,
       "net": -65
     },
-    "DashDaoCenterNovDec2026": {
-      "passing": false,
-      "net": 211
-    },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
       "net": 156
@@ -212,5 +208,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-05T08:45:17.699Z"
+  "updated": "2026-12-05T09:15:17.898Z"
 }
