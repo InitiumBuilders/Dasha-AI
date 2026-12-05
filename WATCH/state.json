@@ -2,11 +2,11 @@
   "seen": {
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": 0
+      "net": -8
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": -7
+      "net": -15
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -18,23 +18,23 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -55
+      "net": -63
     },
     "fly-coins": {
       "passing": false,
-      "net": 46
+      "net": 38
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 6
+      "net": -2
     },
     "burn-500-dash": {
       "passing": false,
-      "net": -65
+      "net": -57
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 156
+      "net": 148
     },
     "Dash-APAC-November-December": {
       "passing": true,
@@ -90,7 +90,7 @@
     },
     "Dash-Italia-Management-2026": {
       "passing": true,
-      "net": 565
+      "net": 557
     },
     "mnowatch-hosting-2026": {
       "passing": true,
@@ -213,5 +213,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-05T23:15:17.716Z"
+  "updated": "2026-12-05T23:45:17.932Z"
 }
