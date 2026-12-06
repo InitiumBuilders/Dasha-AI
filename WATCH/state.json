@@ -2,11 +2,11 @@
   "seen": {
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 0
+      "net": -8
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 0
+      "net": 8
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -223,5 +223,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-06T21:45:17.823Z"
+  "updated": "2026-12-06T22:15:17.724Z"
 }
