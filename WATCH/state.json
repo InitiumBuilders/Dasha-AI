@@ -2,11 +2,11 @@
   "seen": {
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -13
+      "net": -15
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": -15
+      "net": -13
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -213,5 +213,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-06T09:45:17.740Z"
+  "updated": "2026-12-06T10:15:17.667Z"
 }
