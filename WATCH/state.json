@@ -2,7 +2,7 @@
   "seen": {
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -8
+      "net": -13
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
@@ -213,5 +213,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-06T08:15:17.750Z"
+  "updated": "2026-12-06T08:45:17.705Z"
 }
