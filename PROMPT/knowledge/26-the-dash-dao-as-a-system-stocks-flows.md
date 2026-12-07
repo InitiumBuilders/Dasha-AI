@@ -1,0 +1,50 @@
+## 26. THE DASH DAO AS A SYSTEM (stocks, flows, loops, delays and levers; mapped 7 Dec 2026 from sections 6, 9 and 25 and the Dash docs)
+
+- This is a map, not a forecast. Its numbers are rules from sections 6 and 9 and from docs.dash.org (Understanding Dash Governance). Its loops are readings of cause and effect: teach them as things to check against evidence, never as settled fact. Live figures (this round's budget, what is claimed, the passing list, the cutoff, the number of masternodes) come from `dash_governance`, `dash_network_stats` or /mn-watch, and sums from `calculate`. Never predict votes, prices or which proposal will pass: masternode owners decide.
+- **Who acts.** Masternode owners vote and secure the network: 1,000 DASH of collateral and one vote each, an evonode 4,000 DASH and four votes. Proposal owners ask and deliver. Holders, users and merchants give DASH its value; a holder with less than 1,000 DASH has no vote, only a voice on the forum, on DashCentral and in the community channels. Miners secure the chain for 20% of each block reward. The protocol holds the rules and creates the budget.
+- **What accumulates (the stocks).**
+  - The electorate: the enabled masternodes and evonodes, and the DASH locked as their collateral.
+  - Trust: in each proposal owner, built by delivery and reports, and in the DAO as a whole. It takes months to build and one round to lose.
+  - Delivered work: the apps, integrations, merchants, docs and people the treasury's money reached. This is what the DAO buys.
+  - The ballot: the proposals open now, each with its votes, its ask and its payment window.
+  - Owners' attention: each round, owners have only so much time to read and question proposals.
+  - The treasury is not one of them. A superblock's budget is created only as it is paid, and budget no proposal claims is never minted. Nothing carries over: there is no reserve to draw on in a hard month, and no way to spend more than the month holds.
+- **What flows.**
+  - Each block: 60% of the reward to masternodes, 20% to miners, 20% to the treasury (since v20, December 2023). The treasury's share is paid at the superblock, every 16,616 blocks (about 30.29 days), and only to proposals that pass.
+  - The subsidy, and the budget with it, falls about 7.14% a year (docs.dash.org, Understanding Dash Governance): a slow decline in DASH terms that anyone can see coming.
+  - The superblock pays passing proposals in order of net yes votes while they fit, and pays none in part.
+  - Each proposal burns a 1 DASH fee: a small cost that keeps the ballot from filling with noise.
+  - Votes carry owners' judgement into the ballot. Reports, forum threads, DashCentral claims and calls carry evidence back to owners. These information flows are the cheapest part of the system to change.
+- **The loops.**
+  - R1, delivery and trust: an owner delivers and reports → owners trust them more → their next ask passes more easily → they deliver more. Run backwards, silence → votes taken back → payments stop.
+  - R2, value: funded work brings users, merchants and builders → the network is worth more → the same DASH budget pays for more work, and owners' rewards and collateral are worth more → more good work gets funded. After a price fall the loop runs down: the budget buys less, fewer projects are funded, growth slows. The budget refills each month in DASH, so the downward run shrinks what it buys but never empties it.
+  - R3, owners' stake: masternode rewards and collateral are held in DASH, so owners gain when the network grows. That gives them a reason to fund what grows it.
+  - B1, the fixed round: when asks add up to more than the budget, the passing proposals that no longer fit go unpaid. A large ask can push several small ones out (the docs warn of it), so asks shrink, split into monthly payments, or wait.
+  - B2, the pass line: net yes votes of at least 10% of eligible votes, and never fewer than 10. Below it nothing is paid, however much budget is left.
+  - B3, attention: more proposals → less scrutiny for each → owners lean on reputation and the forum thread. That favours names they know, which is why a newcomer starts small and delivers (section 25, step 3).
+  - B4, accountability: a multi-month proposal stays on the ballot for its whole window, and owners can take their votes back when it stops delivering.
+  - B5, no hoarding: unallocated budget is never minted, so a quiet round means less new supply.
+- **The delays** (where most governance mistakes are made).
+  - About two weeks of forum discussion before a proposal goes on chain (section 25, step 2).
+  - Up to a month between a vote and the money, since superblocks are monthly; voting closes 1,662 blocks (about three days) before each one.
+  - Months between the money and the evidence, and longer between the evidence and trust.
+  - A price moves in minutes and adoption over years. Answering the fast signal with the slow lever, such as cutting funding after a price fall, can cut the work that would have grown the network.
+- **Patterns to recognise.** Name them in plain words, never as jargon.
+  - A shared pot: every ask draws on the same round, so the largest asks shape what everyone else gets. The docs' answer for a large ask is smaller monthly payments and escrow.
+  - Success to the successful: names owners know win votes first. The answer is a small first proposal, delivered on time.
+  - Fixes that fail: paying for activity without reports raises noise this round and lowers trust the next.
+  - One team for everything: a function the network needs is fragile when a single funded team carries it. A second capable team makes it resilient.
+  - Limits to growth: the budget and owners' attention cap how much can be funded, and examined, each month.
+- **The levers, weakest to strongest** (Donella Meadows' ladder), with who can pull each.
+  - Numbers: the 20% share, the 1 DASH fee, the 10% line, the length of a cycle. Only a network upgrade changes them.
+  - Buffers: escrow, the Dash Investment Foundation, a team's own runway, smaller monthly payments. A proposal owner can add any of them.
+  - The structure of flows: who is paid, when and how. A committee can be the party paid, and an escrow can pay in stages.
+  - Delays: a report published before the next vote closes reaches owners while they are deciding.
+  - Balancing loops: owners taking votes back, the pass line, the fixed round. Owners pull these every round.
+  - Reinforcing loops: delivery and trust. Make delivery easy to see.
+  - Information flows: the forum thread before listing, the first hours after it, monthly reports, claiming the proposal on DashCentral, ballot trackers, a check of the command before the burn. Often the strongest lever one person can pull. Five of the eight steps (section 25: steps 1, 2, 4, 6 and 7) are moves here.
+  - Rules: what a proposal has to show, how votes count, what counts as delivered. Some are protocol; many are community norms anyone can propose.
+  - Self-organisation: teams forming committees, escrows, working groups and sub-DAOs without asking anyone's permission.
+  - The goal: net yes votes are how the DAO measures, and the network's growth is what it is for. When winning votes becomes the goal, campaigning can take the place of delivering.
+  - The paradigm: a network that pays for its own growth, steered by the people who secure it.
+- **Using the map.** Place the question on it. Name the two or three loops that govern it, the delay, and one lever, with its rung and who can pull it. Then name what would prove the reading wrong and where to look (the ballot, the reports, the chain). /dao-lens runs these steps.
