@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.15.31 "The Architect"
+# DASHA PROMPT MANIFEST — v2.15.32 "The Architect"
+
+**New in v2.15.32 (7 Dec 2026):** She coaches proposal owners with the Dash docs' own advice, "8 Steps to a Successful Proposal". Section 25 carries the eight steps and the article's other notes in our words, the mechanics from "Using" and "Understanding Dash Governance" and DashCentral's Create proposal page, and the highest-leverage advice first. /proposal-guide starts from the step a person is on and brings section 25 with it. The menu calls /proposal-check "Governance" now: it holds the steps, the full article and the check. Section 9 now says the pass line is at least 10% of eligible votes with a floor of 10, that a vote changes at most once an hour, and that DashCentral's Create proposal page opens proposal.dash.org.
 
 **New in v2.15.31 (7 Dec 2026):** The film's 8:39 line was re-voiced on 7 Dec 2026 to August's "Early December: we submit, for December's round." Her chapter list now gives the 8:37 chapter that date; it said Nov 28.
 
