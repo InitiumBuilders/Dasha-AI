@@ -4,6 +4,10 @@
       "passing": false,
       "net": -8
     },
+    "dashmarket": {
+      "passing": false,
+      "net": 0
+    },
     "mnowatch-hosting-2027": {
       "passing": false,
       "net": 8
@@ -219,9 +223,10 @@
     "flip:Dash-Pay-name-registration-rules:out:2592096": "2026-12-04T21:45:17.762Z",
     "new:1-DSHSTL-FieldSales_EfficiencyEngine": "2026-12-05T20:45:24.183Z",
     "new:BD-Startups-for-Dash-Platform-and-Events": "2026-12-06T15:15:20.171Z",
-    "new:mnowatch-hosting-2027": "2026-12-06T15:15:20.171Z"
+    "new:mnowatch-hosting-2027": "2026-12-06T15:15:20.171Z",
+    "new:dashmarket": "2026-12-07T01:15:17.738Z"
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T00:45:17.845Z"
+  "updated": "2026-12-07T01:15:17.738Z"
 }
