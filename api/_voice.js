@@ -1,6 +1,6 @@
 /* HER VOICE, the shared half. /api/chat signs what she said; /api/voice reads it aloud.
 
-   The voice is Honor, on ElevenLabs. It costs money per character, so it is closed three ways:
+   The voice is Navia EV3, on ElevenLabs. It costs money per character, so it is closed three ways:
      1. The key is read from the environment (ELEVENLABS_API_KEY) and nowhere else. It is never logged, never sent
         to a browser, never part of an error. With no key the voice is simply off and the page uses the device's own.
      2. Only a reply she really gave can be read. /api/chat hands each reply a ticket (an HMAC of its text, keyed
@@ -11,7 +11,7 @@
    Nothing here stores a question, an answer or anything about a person. */
 const crypto = require('crypto');
 
-const HONOR = 'cHlKR8aJujyitGaZzzp0';          /* the anchor voice of the team's projects */
+const NAVIA = 'DHVExYJufIqwK8qaWtfb';          /* Navia EV3, the voice of the team's projects */
 const MAX_SPEECH = 6000;                        /* characters read from one reply, about six minutes */
 const MAX_PARTS = 12;
 const FIRST = 420, REST = 900;                  /* a short first part starts playing sooner */
@@ -20,7 +20,7 @@ const key = () => String(process.env.ELEVENLABS_API_KEY || '').trim();
 const ready = () => key().length >= 20;
 const voiceId = () => {
   const v = String(process.env.ELEVENLABS_VOICE_ID || '').trim();
-  return /^[A-Za-z0-9]{16,32}$/.test(v) ? v : HONOR;
+  return /^[A-Za-z0-9]{16,32}$/.test(v) ? v : NAVIA;
 };
 const model = () => {
   const m = String(process.env.ELEVENLABS_MODEL || '').trim();
@@ -77,4 +77,4 @@ function parts(text) {
   return out.slice(0, MAX_PARTS);
 }
 
-module.exports = { HONOR, ready, key, voiceId, model, ticket, valid, speakable, parts, MAX_SPEECH };
+module.exports = { NAVIA, ready, key, voiceId, model, ticket, valid, speakable, parts, MAX_SPEECH };

@@ -115,7 +115,11 @@ async function toTeam(text) {
 }
 
 /* Record one signal. Never throws — a broken loop must never break an answer. */
-async function record(ev) {
+async function record(given) {
+  /* the words go to the team's group and to a public issue, so every address, signature and signed line is masked
+     here too, and text holding a key or a phrase is held whole (cross-02; api/chat.js masks before it calls) */
+  const m = (x) => (x == null ? x : require('./_guard.js').redact(String(x)));
+  const ev = Object.assign({}, given, { q: m(given.q), a: m(given.a), note: m(given.note), tools: m(given.tools) });
   const good = !!ev.good;
   const note = String(ev.note || '').trim();
 

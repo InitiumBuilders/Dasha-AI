@@ -119,6 +119,7 @@ cannot get past.
 | `TELEGRAM_BOT_TOKEN` | A bot token from [@BotFather](https://t.me/BotFather). This bot sends `/human-support` tickets and feedback to your team. It is also the team's own bot for `/hours`. |
 | `SUPPORT_CHAT_ID` | The chat id of your team's channel or group. Add the bot to it, post a message, then read the id from `https://api.telegram.org/bot<TOKEN>/getUpdates`. Group ids are negative. |
 | `TELEGRAM_BOT_IDS` | Optional. Bot ids, comma-separated (the number before the colon in a token). When set, the Telegram webhook serves only these bots and your own. |
+| `TELEGRAM_WEBHOOK_SECRET` | Optional. The `secret_token` you gave `setWebhook` for the bot in `TELEGRAM_BOT_TOKEN`, whose webhook address has no `?t=`. Telegram sends it in a header, and an update for that bot without it is refused. While it is unset, such an update is served only from Telegram's address ranges. |
 
 Set the first two together or leave both out. `/human-support` returns its reply either way;
 without them the ticket goes nowhere.
@@ -276,9 +277,12 @@ grep -rniE "initiumbuilders|dashsupport|dash support team|builtbyaugust" api web
 `TZ` in `_hours.js` is the team's time zone, and the ledgers count their days in it.
 
 **Your own proposals.** If your team asks the Dash treasury for funding, she has to say so
-whenever she names that proposal. Set the pattern in `api/_ours.js`. The same kind of pattern
-sits inline in `x.js` (the `ours` field), `_watch.js` (the tally over time) and `_tools.js`
-(`team_record` and `OUR_MARK`), where it still matches the Dash Support Team's proposals.
+whenever she names that proposal. Set the patterns in `api/_ours.js`: `OUR_NAME` for the name
+your team's proposals are submitted under on the chain (or their hashes in `OUR_HASHES`), and
+`OURS` for your team's names in text. `x.js`, `_watch.js`, `_tools.js`, `_tally.js` and
+`telegram.js` read them from there. Two lines still name the Dash Support Team: `OUR_MARK` in
+`_tools.js`, the note her governance tool adds to the team's own proposal, and `TEAM_NAMES` in
+`telegram.js`, which keeps `/signal` off the team's own proposal.
 
 **The team's record.** `team_record`, `help_form_link`, `/hours` and `/helped` report and write
 the Dash Support Team's own public record. Point them at your own, or take the two tools out of
@@ -302,10 +306,12 @@ Point your own bot at your own deployment:
 curl "https://api.telegram.org/bot<YOUR_BOT_TOKEN>/setWebhook?url=https://<your-deployment>/api/telegram%3Ft%3D<YOUR_BOT_TOKEN>"
 ```
 
-Add the bot to your group. She answers when mentioned, when replied to, or on `/ask`, in under
-about 200 words of plain text, with 2 tool rounds ([why](ARCHITECTURE.md#the-surfaces)). The
-token rides the webhook URL. The running instance remembers which bot a token belongs to for six
-hours and writes it nowhere.
+Add the bot to your group. She answers when mentioned, when someone replies to one of her own
+messages, or on `/ask`, in under about 200 words of plain text, with 2 tool rounds
+([why](ARCHITECTURE.md#the-surfaces)). The token rides the webhook URL. The running instance
+remembers which bot a token belongs to for six hours and writes it nowhere. An update is served
+only when it comes from Telegram's address ranges, which the code reads from Vercel's own
+client-address header.
 
 On Telegram she always answers with the pro mind, so each question costs more than one on the
 web. The webhook address is public. Set `TELEGRAM_BOT_IDS` so that only your own bots can spend

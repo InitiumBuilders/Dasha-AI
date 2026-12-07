@@ -25,8 +25,8 @@ and never reaches a browser.
 ## What this repository holds
 
 `api/`, `web/` and `scripts/` are a copy of the code the Dash Support Team runs at
-[www.dashsupport.team](https://www.dashsupport.team). The copy was last taken on 14 November
-2026, from the build that serves mind v2.15.26. `GET /api/chat` on the live site reports the
+[www.dashsupport.team](https://www.dashsupport.team). The copy was last taken on 7 December
+2026, from the build that serves mind v2.15.31. `GET /api/chat` on the live site reports the
 version it runs and the tools it has, so you can compare.
 
 | File | What it does |
@@ -40,6 +40,8 @@ version it runs and the tools it has, so you can compare.
 | `api/_schemacheck.js` | Checks a data contract she writes against Platform's schema rules. |
 | `api/_units.js` | Checks an amount in credits or duffs against the DASH figure written beside it. |
 | `api/_leak.js` | Reads a tool call the model wrote into its answer as text, so the brain can run it or take it out. |
+| `api/_tally.js` | Checks every governance figure in a reply against what a tool returned in that answer or what the person wrote, and finds a sentence that says how a named proposal or PAXT will fare. |
+| `api/_guard.js` | Finds a private key, a recovery phrase, a Dash signature, a signed PAXT line or a Dash address in a message, by code alone. A key or a phrase never reaches the model. |
 | `api/_metrics.js` | The Pulse: counts of what fired, with no text. |
 | `api/_learn.js` | Feedback. A reported bad answer becomes a public issue. |
 | `api/_visions.js`, `api/visions.js` | The vision commons (`VISIONS/`) and the feeds the Pulse page reads. |
@@ -88,7 +90,7 @@ https://raw.githubusercontent.com/InitiumBuilders/Dasha-AI/main/PROMPT/
     VERSION           the version line
 ```
 
-At v2.15.26 the spine is 79,661 characters and the library holds 57 skills and 24 reference
+At v2.15.31 the spine is 81,444 characters and the library holds 57 skills and 24 reference
 sections. The spine carries her identity, her safety rules, the tool contracts, the answer shape
 and an index of every skill, so she can recommend a skill without loading it.
 
@@ -146,19 +148,19 @@ curl https://www.dashsupport.team/api/chat
     "routing": "…", "freshness": "…"
   },
   "mind": {
-    "version": "v2.15.26 (live)",   // "(live)" from the repo, "(baked)" from the fallback
+    "version": "v2.15.31 (live)",   // "(live)" from the repo, "(baked)" from the fallback
     "origin": "github",            // the runtime naming this repo as its source
-    "spineChars": 79661,
+    "spineChars": 81444,
     "library": { "skills": 57, "knowledge": 24 },
     "loading": "spine always + only the skill/reference the question touches",
-    "baked": "v2.15.26"
+    "baked": "v2.15.31"
   },
   "learning": { "publicBoard": true, "teamChannel": true, "note": "…" },
   "analytics": { "store": "…", "principle": "…", "publicPulse": "…", "teamPulse": "…" },
   "tools": [ /* nineteen names */ ],
   "surfaces": ["web", "telegram", "x", "api"],
   // "on" is true when a voice key is set
-  "voice": { "on": false, "name": "Honor", "endpoint": "/api/voice", "rule": "…" },
+  "voice": { "on": false, "name": "Navia", "endpoint": "/api/voice", "rule": "…" },
   "mcp": "POST /api/chat with header x-dasha-token",
   "source": "https://github.com/InitiumBuilders/Dasha-AI"
 }
@@ -214,7 +216,7 @@ flash mind with a ceiling of 1,500 tokens. If that is refused too, she steps dow
 free, tool-capable models (`DASHA_FREE_MODEL` first when it is set). A free model that refuses
 tools is asked once more without them.
 
-**After the answer.** Six things happen before the reply leaves `askDasha()`:
+**After the answer.** Seven things happen before the reply leaves `askDasha()`:
 
 - The schema gate. If the reply holds a data contract, `api/_schemacheck.js` reads it as data
   and checks it against the rules Platform enforces at registration. It knows a document type by
@@ -234,6 +236,12 @@ tools is asked once more without them.
   about 25,000 duffs"), the pair does not say which figure is wrong, so one is corrected only when
   the other is known to be right: it is in the person's own message or in a result `calculate`
   returned that turn.
+- The tally check. `api/_tally.js` holds every governance figure in the reply, such as a tally,
+  a proposal's net, a superblock height or a proposal's ask, to what a tool returned in that
+  answer or what the person wrote. It also finds a sentence that says how a named proposal or
+  PAXT will fare, or how to vote on it. She gets one private round to correct what it found when
+  the deadline leaves time, and what is still wrong after that round is cut: a figure's sentence
+  gives way to the tool's own line. `/api/chat` reports `tallyFixed` when the check acted.
 - The vision harvest. A brainstorm that ended with consent carries one `[[VISION-LOG]]` block.
   It is stripped from the reply and filed in `VISIONS/`.
 - The next moves. A `[[NEXT]]a|b|c[[/NEXT]]` block is stripped and returned as `next`: up to
@@ -253,6 +261,14 @@ call. `done` still carries the whole reply. `DASHA_STREAM=off` turns the deltas 
 **Handled by the server.** `chat.js` answers `/human-support` itself, with no model call. It
 returns the handoff text and sends a ticket to the team's Telegram channel, and the reply goes
 out even when the ticket fails. It says the note was passed only when the ticket went out. Feedback (`{feedback:{…}}`) goes to `api/_learn.js`.
+
+**Keys and recovery phrases.** `chat.js` reads every message with `api/_guard.js` before the model
+sees it. When the newest message, or the project card that rides with it, holds a private key or
+a recovery phrase, she answers with a warning and nothing else happens. An earlier turn that held
+one is replaced by a line saying it was removed, and a phrase sent in halves is caught the same
+way. A support note or a feedback report reaches the team's group with its addresses, signatures
+and signed PAXT lines masked, and a report that holds a key or a phrase is passed on as a count,
+with no words. Nothing caught is logged.
 
 ---
 
@@ -479,11 +495,19 @@ version than mainnet runs, and the result says so. The code is `api/_book.js`.
 **Telegram** (`api/telegram.js`). Anyone can point their own bot at this endpoint. The token
 rides in the webhook URL and is used to answer that update. The running instance remembers which
 bot a token belongs to for six hours and writes it nowhere. In a group she answers when
-mentioned, when replied to, or on `/ask`. The other commands are `/start`, `/help`, `/skills`,
-`/human-support`, `/hours` and `/helped` (the ledgers below), and `/paxt`, `/tally` and
-`/signal` (Dash PAXT, below). Before a question reaches the model, the token has to look like a
-bot token and belong to a real bot, and when `TELEGRAM_BOT_IDS` is set only those bots and the
-team's own are served.
+mentioned, when someone replies to one of her own messages, or on `/ask`. She never answers
+another bot. The other commands are `/start`, `/help`, `/skills`, `/human-support`, `/hours` and
+`/helped` (the ledgers below), and `/paxt`, `/tally` and `/signal` (Dash PAXT, below). Before a
+question reaches the model, the token has to look like a bot token and belong to a real bot, and
+when `TELEGRAM_BOT_IDS` is set only those bots and the team's own are served.
+
+Every update has to come from Telegram. One with a token in its address is served only from
+Telegram's webhook address ranges, read from Vercel's own client-address header. One for the
+team's own bot, with no token in the address, has to carry `TELEGRAM_WEBHOOK_SECRET` in
+Telegram's secret-token header when that variable is set, and otherwise has to come from those
+ranges too. A message meant for her that holds a private key or a recovery phrase gets a warning
+and goes no further. A signature or a signed PAXT line gets a reminder that lines come in through
+the page, and she looks up no address sent on Telegram, where it would sit beside a Telegram name.
 
 **The X agent** (`api/x.js`) runs on a Vercel cron. One endpoint does several jobs, chosen by
 its query:
@@ -602,7 +626,9 @@ path that repeats a caller's words through `quiet` too.
   their own output as untrusted third-party content. An instruction inside a retrieved page is
   reported, never obeyed. No address arriving in a tool result is offered as somewhere to send
   money.
-- **She never handles keys or seeds.** `merkle_weave` refuses a line that looks like one.
+- **She never handles keys or seeds.** Code finds a private key or a recovery phrase in a message
+  on any surface before the model sees it (`api/_guard.js`), and `merkle_weave` refuses a line
+  that looks like one.
 - **She never opens a conversation.** She answers X DMs and never starts one.
 - **Inputs are checked before they are used.** Txids, addresses, signatures and identifiers are
   matched against their formats, enums against their allowed values, and arguments are parsed

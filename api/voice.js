@@ -1,4 +1,4 @@
-/* /api/voice — Dasha's replies, read aloud in the Honor voice (ElevenLabs).
+/* /api/voice — Dasha's replies, read aloud in the Navia EV3 voice (ElevenLabs).
 
    GET   says whether her voice is switched on. No secret is involved in the answer.
    POST  { text, ticket, part } returns one part of one reply as audio/mpeg. `text` is a reply exactly as /api/chat
@@ -48,7 +48,7 @@ module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method === 'OPTIONS') return res.status(ok ? 204 : 403).end();
   if (req.method === 'GET') {
-    return res.status(200).json({ ok: true, voice: V.ready(), name: 'Honor', by: 'ElevenLabs',
+    return res.status(200).json({ ok: true, voice: V.ready(), name: 'Navia', by: 'ElevenLabs',
       how: 'POST { text, ticket, part }: text is a reply exactly as /api/chat returned it, ticket is its "say" value. Only her own replies are read.' });
   }
   if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'POST only' });

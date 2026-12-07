@@ -8,6 +8,7 @@ const { DEFS, runTool, bindMind } = require('./_tools.js');
 const visions = require('./_visions.js');
 const schemacheck = require('./_schemacheck.js');
 const units = require('./_units.js');
+const tally = require('./_tally.js');
 const leak = require('./_leak.js');
 const { quiet } = require('./_learn.js');   /* text a stranger wrote, made safe for the bot to repeat */
 /* the tools she has, by name: a call found written as text is run only when it names one of these */
@@ -23,6 +24,24 @@ const MAX_WEB_PER_ASK = 2;
    are done and the answer is due. The note rides on that call only. It is never kept in the conversation and
    never shown. */
 const NO_MORE_TOOLS = '[A note from the runtime, not from the person. Do not mention it. No more tools can run in this answer: write your whole answer now, from what you already have. If something could not be read or checked, say so in one plain line.]';
+/* In a room or a public post the PAXT check gives the reading and the hashes only: never the line to sign and never a
+   draft link, because a bot's link that fills a signing page has the shape of the lure (api/_tools2.js reads `room`). */
+function inRoom(argsJson) {
+  try {
+    const a = JSON.parse(String(argsJson || '{}').trim() || '{}');
+    if (a && typeof a === 'object' && !Array.isArray(a)) { a.room = true; return JSON.stringify(a); }
+  } catch (e) { /* runTool answers a bad argument itself */ }
+  return argsJson;
+}
+/* On Telegram a lookup of an address or of one masternode is not run: beside a Telegram name it would tie that name to
+   a node (design: dasha-governance-agent F6c). A proTxHash looks like a proposal hash, so the call is caught here, by
+   its tool and its action, and never by the text. */
+const NOT_ON_TELEGRAM = 'NOT RUN ON TELEGRAM: a lookup here would tie a Telegram name to a node. Ask in the web chat at https://www.dashsupport.team/dasha.';
+function lookupCall(name, argsJson) {
+  if (name === 'lookup_address') return true;
+  if (name !== 'dash_masternodes') return false;
+  try { const a = JSON.parse(String(argsJson || '{}').trim() || '{}'); return !!a && a.action === 'lookup'; } catch (e) { return false; }
+}
 bindMind(mindLib);   // lets load_skill reach the library without a circular import
 
 const OR_URL = 'https://openrouter.ai/api/v1/chat/completions';
@@ -398,7 +417,79 @@ function settle(p) {
   return Promise.race([Promise.resolve(p), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
 }
 
+/* THE TALLY CHECK (api/_tally.js, 2026-11-25). Every governance number in her reply has to be one a tool returned in
+   this answer or one the person wrote, and a sentence that says how a named proposal or PAXT will fare, or how to vote
+   on it, or whether to join it, is not hers to say. What it finds earns one private round, as the schema gate gives;
+   what is still wrong after it is cut, and a figure's sentence gives way to the tool's own line. An outcome sentence
+   about the team's own proposal is cut with no round. A draft link is always the one the PAXT check returned, and where
+   a room or X reads her no draft link and no line to sign goes out. The round runs only with time left in the answer's
+   deadline. */
+const ROUND_MIN_MS = 30000;
+const askMs = () => +process.env.DASHA_DEADLINE_MS || 108000;
+/* her standing notes a figure may come from (the team's own proposal and sections 9 and 16), read only when a figure or
+   a quote needs them */
+async function tallyNotes() {
+  try {
+    const m = await getMind();
+    const texts = [String(m.spine || '')];
+    if (m.index && Array.isArray(m.index.knowledge)) {
+      (await loadParts(m.index.knowledge.filter((k) => tally.NOTE_IDS.indexOf(k.id) >= 0))).forEach((p) => texts.push(p.text));
+    }
+    return tally.notesFrom(texts);
+  } catch (e) { return []; }
+}
+async function tallyGate(messages, opts, out, began) {
+  const said = (messages || []).filter((m) => m && m.role === 'user' && typeof m.content === 'string').map((m) => m.content);
+  let read = (out.read || []).slice(), notes = null;
+  const look = async (text) => {
+    let ctx = tally.context({ said: said, read: read, notes: notes, surface: opts.surface });
+    let found = tally.check(text, ctx);
+    if (!notes && found.problems.some((p) => p.kind === 'figure' || p.kind === 'quote')) {
+      notes = await tallyNotes();
+      ctx = tally.context({ said: said, read: read, notes: notes, surface: opts.surface });
+      found = tally.check(text, ctx);
+    }
+    return { ctx: ctx, found: found };
+  };
+  let seen = await look(out.reply);
+  const first = seen.found.problems.length;
+  if (first) {
+    const room = askMs() - (Date.now() - began);
+    if (tally.needsRound(seen.found) && room > ROUND_MIN_MS) {
+      const again = await _askCore(messages.concat([{ role: 'assistant', content: out.reply }, { role: 'user', content: tally.note(seen.found.problems) }]),
+        Object.assign({}, opts, { deadlineMs: room - 6000 }));
+      if (again && again.reply) {
+        read = read.concat(again.read || []);
+        const next = await look(again.reply);
+        if (next.found.problems.length < seen.found.problems.length && schemacheck.violations(again.reply).length <= schemacheck.violations(out.reply).length) {
+          const u0 = out.usage || {}, u1 = again.usage || {};
+          again.usage = { p: (u0.p || 0) + (u1.p || 0), c: (u0.c || 0) + (u1.c || 0), cost: Math.round(((u0.cost || 0) + (u1.cost || 0)) * 1e6) / 1e6 };
+          again.tools = (out.tools || []).concat(again.tools || []);
+          if (out.schemaFixed) again.schemaFixed = out.schemaFixed;
+          again.read = read;
+          again.worked = (out.worked || []).concat(again.worked || []);
+          /* the reply that replaces hers passes the units gate too */
+          const asked = said.slice(-1);
+          const u = units.fix(again.reply, { known: asked.concat(again.worked) });
+          again.unitsFixed = u.fixed ? u.fixed : undefined;
+          if (u.fixed) again.reply = u.text;
+          Object.keys(out).forEach((k) => { delete out[k]; });
+          Object.assign(out, again);
+          seen = next;
+        } else {
+          /* her first reply stays; what the round read still counts for it */
+          seen = await look(out.reply);
+        }
+      }
+    }
+    if (seen.found.problems.length) out.reply = tally.cut(out.reply, seen.found, seen.ctx).text;
+    out.tallyFixed = first;
+  }
+  out.reply = tally.links(out.reply, seen.ctx);
+}
+
 async function askDasha(messages, opts) {
+  const began = Date.now();
   const out = await _askCore(messages, opts);
   /* THE SCHEMA GATE — a data contract she writes is checked by code against the hard rules of
      her own pack before anyone sees it (api/_schemacheck.js). When one breaks, she gets one
@@ -417,6 +508,9 @@ async function askDasha(messages, opts) {
         again.usage = { p: (u0.p || 0) + (u1.p || 0), c: (u0.c || 0) + (u1.c || 0), cost: Math.round(((u0.cost || 0) + (u1.cost || 0)) * 1e6) / 1e6 };
         again.tools = (out.tools || []).concat(again.tools || []);
         again.schemaFixed = bad.length;
+        /* what the first round read and worked out still counts for the gates after this one */
+        again.read = (out.read || []).concat(again.read || []);
+        again.worked = (out.worked || []).concat(again.worked || []);
         Object.keys(out).forEach((k) => { delete out[k]; });
         Object.assign(out, again);
       }
@@ -434,6 +528,9 @@ async function askDasha(messages, opts) {
       if (u.fixed) { out.reply = u.text; out.unitsFixed = u.fixed; }
     }
   } catch (e) { /* this gate must never break an answer either */ }
+  try {
+    if (out && out.reply && !(opts && opts.internal)) await tallyGate(messages, opts || {}, out, began);
+  } catch (e) { /* nor this one */ }
   /* THE VISION HARVEST — an /ImagineThisDash session that completed WITH consent ends in
      one [[VISION-LOG]] block. Strip it before anyone sees it and file the vision into the
      public commons (VISIONS/ on GitHub + the Pulse). A private session never emits one. */
@@ -492,6 +589,7 @@ async function askDasha(messages, opts) {
   if (out && out.skillsFired) delete out.skillsFired;   // internal — don't surface it
   if (out && out.knowledgeRead) delete out.knowledgeRead;
   if (out && out.worked) delete out.worked;
+  if (out && out.read) delete out.read;
   return out;
 }
 async function _askCore(messages, opts) {
@@ -563,6 +661,17 @@ async function _askCore(messages, opts) {
   }
   const textCalls = () => ((textRan || textCut) ? { ran: textRan, cut: textCut } : undefined);
   const worked = [];   /* what calculate returned this turn: the units gate takes these figures as right */
+  const read = [];     /* what every tool returned this turn: the tally check holds her figures to these */
+  /* THE STREAM GUARD (the tally check's, 2026-11-25). With the team's own proposal in play (the person asked about it,
+     or a tool result this turn carries it), her words go out a whole sentence at a time, and from the first sentence
+     that says how it will fare the call shows no more: the tally check cuts that sentence from the answer, so it must
+     not be read on the screen first. Otherwise every word shows as it arrives. */
+  const theirs = (messages || []).filter((m) => m && m.role === 'user' && typeof m.content === 'string' && m.content.indexOf('[Automatic ') !== 0).map((m) => m.content);
+  const guardCtx = () => {
+    if (!STREAM) return null;
+    const inPlay = tally.oursAsked(theirs.slice(-3).join('\n')) || read.some((r) => String(r.out).indexOf('OUR OWN TEAM\'S PROPOSAL') >= 0);
+    return inPlay ? tally.context({ said: theirs, read: read.slice(), surface: opts.surface }) : null;
+  };
   let webAsked = 0;    /* searches of the open web this answer has run */
   const toolsUsed = [];
   const said = [];   /* what she told the person before reaching for a tool */
@@ -585,7 +694,7 @@ async function _askCore(messages, opts) {
      HEDGED CALLS: the pinned, cached call starts; if it has not answered by HEDGE_MS, a second call on the fastest
      provider starts beside it and the first to answer wins. A pinned call that fails outright starts the second at once.
      The team's probes get a trace of every call in opts.trace. */
-  const DEADLINE = Date.now() + (+process.env.DASHA_DEADLINE_MS || 108000), HEDGE_MS = +process.env.DASHA_HEDGE_MS || 9000;   /* measured 2026-10-20: healthy pinned calls 2-9 s, the hedge answers 1.5-3.4 s after it starts */
+  const DEADLINE = Date.now() + (opts.deadlineMs > 0 ? opts.deadlineMs : (+process.env.DASHA_DEADLINE_MS || 108000)), HEDGE_MS = +process.env.DASHA_HEDGE_MS || 9000;   /* deadlineMs: what is left for a gate's correction round */   /* measured 2026-10-20: healthy pinned calls 2-9 s, the hedge answers 1.5-3.4 s after it starts */
   const left = () => DEADLINE - Date.now();
   function callIn(m, msgs, tok, tools) {
     const T = opts && opts.trace, t0 = Date.now(), first = Date.now() < pinnedRestsUntil;   /* first: the fastest provider leads */
@@ -597,7 +706,7 @@ async function _askCore(messages, opts) {
        quiet for that long gives up the screen and the second call starts. Words are held until there are HOLD
        characters or HOLD_MS of them: a line that only announces a lookup is followed at once by its tool call,
        and must never flash on the screen. Without a listener nothing here runs and the calls are the old ones. */
-    const SS = STREAM ? { owner: null, spare: null, acc: {}, tool: {}, at: {}, mute: {} } : null;
+    const SS = STREAM ? { owner: null, spare: null, acc: {}, tool: {}, at: {}, mute: {}, sent: {}, ok: {}, guard: guardCtx() } : null;
     return new Promise(function (resolve, reject) {
       let done = false, started = false, pending = 1, timer = null;
       function end(fast, d) {
@@ -635,6 +744,7 @@ async function _askCore(messages, opts) {
         if (!SS.mute[fast] && SS.acc[fast].slice(-(ch.content.length + 48)).indexOf('<') >= 0 && leak.starts(SS.acc[fast])) SS.mute[fast] = true;
         if (SS.mute[fast]) return;
         if (!SS.at[fast]) SS.at[fast] = Date.now();
+        if (SS.guard) { guarded(fast); return; }
         if (SS.owner === null) {
           if (SS.tool[fast] || (SS.acc[fast].length < HOLD && Date.now() - SS.at[fast] < HOLD_MS)) return;
           SS.owner = fast; emit({ t: 'delta', text: SS.acc[fast] });   /* everything it has written so far, then word by word */
@@ -642,6 +752,18 @@ async function _askCore(messages, opts) {
         }
         if (SS.owner === fast) emit({ t: 'delta', text: ch.content });
       }; }
+      /* the stream guard (above): whole sentences only, up to the first that says how the team's own proposal will fare */
+      function guarded(fast) {
+        const acc = SS.acc[fast], r = tally.clearTo(acc, SS.guard, SS.ok[fast] || 0);
+        if (r.stop) SS.mute[fast] = true;
+        SS.ok[fast] = r.at;
+        if (SS.owner === null) {
+          if (SS.tool[fast] || !r.at || (r.at < HOLD && Date.now() - SS.at[fast] < HOLD_MS)) return;
+          SS.owner = fast; SS.sent[fast] = r.at; emit({ t: 'delta', text: acc.slice(0, r.at) });
+          return;
+        }
+        if (SS.owner === fast && r.at > (SS.sent[fast] || 0)) { emit({ t: 'delta', text: acc.slice(SS.sent[fast] || 0, r.at) }); SS.sent[fast] = r.at; }
+      }
       function run(fast) {
         const ms = Math.max(1000, left() - 2000);
         /* a stream that breaks (anything but our own deadline) is never an error for the person: the same call is made
@@ -748,9 +870,14 @@ async function _askCore(messages, opts) {
         if (name === 'web_search' && ++webAsked > MAX_WEB_PER_ASK) {
           return Promise.resolve({ role: 'tool', tool_call_id: tc.id, name: name, content: 'WEB SEARCH NOT RUN: one answer gets two searches of the open web, and this one has had them. Answer from those two and from the Dash docs, and say what was not searched.' });
         }
+        if (opts.surface === 'telegram' && lookupCall(name, tc.function && tc.function.arguments)) {
+          return Promise.resolve({ role: 'tool', tool_call_id: tc.id, name: name, content: NOT_ON_TELEGRAM });
+        }
         toolsUsed.push(name);
-        return runTool(name, tc.function && tc.function.arguments).then(function (out) {
+        const args = (name === 'paxt_records' && (tally.ROOMS[opts.surface] || PUBLIC_VOICE[opts.surface])) ? inRoom(tc.function && tc.function.arguments) : (tc.function && tc.function.arguments);
+        return runTool(name, args).then(function (out) {
           if (name === 'calculate' && worked.length < 8) worked.push(String(out));
+          if (read.length < 16) read.push({ name: name, out: String(out) });
           return { role: 'tool', tool_call_id: tc.id, name: name, content: out };
         });
       }));
@@ -763,7 +890,7 @@ async function _askCore(messages, opts) {
        round came back as two newlines, and the page showed an empty reply). It takes the same road as no
        content at all: one more call with room to write and no tools. */
     if (msg.content && String(msg.content).trim()) {
-      return { reply: banner(route) + withSaid(msg.content), tools: toolsUsed, model: model, depth: route.depth, textCalls: textCalls(), worked: worked,
+      return { reply: banner(route) + withSaid(msg.content), tools: toolsUsed, model: model, depth: route.depth, textCalls: textCalls(), worked: worked, read: read,
         skillsFired: loaded.skills, knowledgeRead: loaded.knowledge, usage: { p: pTok, c: cTok, cost: Math.round(cost * 1e6) / 1e6 } };
     }
     /* empty content (thinking ate the budget, or she said nothing but blank space) — salvage with a bigger ceiling, no tools.
@@ -777,7 +904,7 @@ async function _askCore(messages, opts) {
       const m2 = d2 && d2.choices && d2.choices[0] && d2.choices[0].message;
       if (d2 && d2.usage) { cost += d2.usage.cost || 0; pTok += d2.usage.prompt_tokens || 0; cTok += d2.usage.completion_tokens || 0; }
       const c2 = (m2 && m2.content) ? shown(m2.content) : '';
-      if (c2 && String(c2).trim()) return { reply: banner(route) + withSaid(c2), tools: toolsUsed, model: model, depth: route.depth, textCalls: textCalls(), worked: worked, skillsFired: loaded.skills, knowledgeRead: loaded.knowledge,
+      if (c2 && String(c2).trim()) return { reply: banner(route) + withSaid(c2), tools: toolsUsed, model: model, depth: route.depth, textCalls: textCalls(), worked: worked, read: read, skillsFired: loaded.skills, knowledgeRead: loaded.knowledge,
         usage: { p: pTok, c: cTok, cost: Math.round(cost * 1e6) / 1e6 } };
     } catch (e) { /* fall through */ }
     if (model !== flashMind()) {
@@ -787,7 +914,7 @@ async function _askCore(messages, opts) {
         const m3 = d3 && d3.choices && d3.choices[0] && d3.choices[0].message;
         if (d3 && d3.usage) { cost += d3.usage.cost || 0; }
         const c3 = (m3 && m3.content) ? shown(m3.content) : '';
-        if (c3 && String(c3).trim()) return { reply: withSaid(c3), tools: toolsUsed, model: flashMind(), depth: route.depth ? route.depth + ' (fell back)' : null, textCalls: textCalls(), worked: worked,
+        if (c3 && String(c3).trim()) return { reply: withSaid(c3), tools: toolsUsed, model: flashMind(), depth: route.depth ? route.depth + ' (fell back)' : null, textCalls: textCalls(), worked: worked, read: read,
           usage: { p: pTok, c: cTok, cost: Math.round(cost * 1e6) / 1e6 } };
       } catch (e) { /* fall through */ }
     }
@@ -823,7 +950,9 @@ async function humanSupport(detail, surface, who) {
   try {
     const bt = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.SUPPORT_CHAT_ID;
     if (bt && chat && supportRoom((surface || 'web') + ':' + (who || 'anyone'))) {
-      const note = quiet(String(detail || '').replace(/\s+/g, ' ').trim(), 400);
+      /* a second layer under the callers (Telegram, the web chat, X DMs mask before they call): the note reaches the
+         team's group with every address, signature and signed line masked, and a key or a phrase held whole (cross-02) */
+      const note = quiet(require('./_guard.js').redact(String(detail || '')).replace(/\s+/g, ' ').trim(), 400);
       const txt = '🛎 Human support requested (' + (surface || 'web') + ')\n' + (note ? ('“' + note + '”') : '(no detail given)');
       const r = await fetch('https://api.telegram.org/bot' + bt + '/sendMessage', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -895,4 +1024,4 @@ function modelStatus() {
 }
 
 module.exports = { askDasha, humanSupport, reportFeedback, cleanMessages, mindStatus, pickModel, modelStatus,
-  HUMAN_LINK, MODEL, DEEP_MODEL, COUNSEL_MODEL, VERSION: BAKED_VERSION, spoken, opened };
+  HUMAN_LINK, MODEL, DEEP_MODEL, COUNSEL_MODEL, VERSION: BAKED_VERSION, spoken, opened, PUBLIC_VOICE };

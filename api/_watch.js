@@ -349,7 +349,7 @@ async function runWatch(opts) {
   /* our proposal's tally over time, kept in this record (no extra commit): the momentum line.
      A point when the tally moves, or every six hours while it holds. It can't be backfilled,
      so it runs before anything draws it. */
-  const o = s.props.find((p) => /dash[\s_-]*support[\s_-]*team|dashsupport/i.test(p.name + ' ' + p.title));
+  const o = s.props.find(isOurs);   /* by the chain name, never the title (RT-dasha-07) */
   if (o) {
     st.ours = Array.isArray(st.ours) ? st.ours : [];
     const last = st.ours[st.ours.length - 1];

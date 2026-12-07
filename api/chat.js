@@ -3,6 +3,7 @@ const { askDasha, humanSupport, cleanMessages, mindStatus, modelStatus, VERSION,
 const learn = require('./_learn.js');
 const metrics = require('./_metrics.js');
 const voice = require('./_voice.js');   /* signs what she said, so /api/voice will read her words and nobody else's */
+const guard = require('./_guard.js');   /* a private key or a recovery phrase never reaches the model, the team's group or a public issue */
 
 /* best-effort per-instance rate limiting (protects the credit pool from casual abuse) */
 const hits = new Map(); // ip -> [ts]
@@ -65,7 +66,7 @@ module.exports = async (req, res) => {
         publicPulse: 'GET /api/chat?pulse=public (no token)', teamPulse: 'GET /api/chat?pulse=1 with x-dasha-token' },
       tools: require('./_tools.js').DEFS.map((d) => d.function.name),
       surfaces: ['web', 'telegram', 'x', 'api'],
-      voice: { on: voice.ready(), name: 'Honor', endpoint: '/api/voice', rule: 'reads only her own replies, each with its ticket' },
+      voice: { on: voice.ready(), name: 'Navia', endpoint: '/api/voice', rule: 'reads only her own replies, each with its ticket' },
       mcp: 'POST /api/chat with header x-dasha-token', source: 'https://github.com/InitiumBuilders/Dasha-AI' });
   }
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
@@ -78,7 +79,13 @@ module.exports = async (req, res) => {
   if (body && body.feedback) {
     const f = body.feedback;
     if (!isMcp && feedbackLimited(clientIp(req))) return res.status(429).json({ error: 'Thank you. That is a lot of feedback for one hour; please try again later.' });
-    const out = await learn.record({ good: !!f.good, q: f.q, a: f.a, note: f.note, tools: f.tools, surface: 'web', ip: isMcp ? null : clientIp(req) });
+    /* a report that holds a private key or a recovery phrase anywhere keeps its words here: only the count travels,
+       so the key is never posted to the team's group or filed as a public issue */
+    const held = [f.q, f.a, f.note, f.tools].some((x) => guard.secret(String(x == null ? '' : x)));
+    /* and every address, signature and signed line in it is masked: the report goes to the team's group and the note
+       to a public issue (cross-02, door-03) */
+    const m = (x) => (held ? '' : guard.redact(String(x == null ? '' : x)));
+    const out = await learn.record({ good: !!f.good, q: m(f.q), a: m(f.a), note: m(f.note), tools: m(f.tools), surface: 'web', ip: isMcp ? null : clientIp(req) });
     metrics.recordFeedback(!!f.good, !!out.filed);
     return res.status(200).json({ ok: true, filed: !!out.filed, url: out.url || null });
   }
@@ -86,14 +93,39 @@ module.exports = async (req, res) => {
   const messages = cleanMessages(body && body.messages);
   if (!messages) return res.status(400).json({ error: 'Send {messages:[{role:"user",content:"…"}]} ending with a user message.' });
 
+  /* the project card — the builder's own note about their build, kept on THEIR device.
+     It rides in, shapes the answer, and is never stored: read, used, gone. */
+  const project = (body && typeof body.project === 'string')
+    ? body.project.replace(/[\u0000-\u001F\u007F]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 420) : null;
+
+  /* THE KEY GUARD (2026-11-25). A private key or a recovery phrase never reaches the model, or the team's group
+     through /human-support. In the newest message, or in the project card that rides with every message, it gets
+     her warning and nothing else happens. In an earlier message (the chat sends its history again each time) it
+     is replaced by a line saying it was removed. The person's turns are also read together, so a phrase sent in
+     halves is held the same way. The card is read as sent and as the model would get it. Addresses, signatures and
+     PAXT lines may reach the model here, since no Telegram name comes with them, but never the team's group: a
+     support note and a report are masked on the way (cross-02). Nothing caught is logged. */
+  const card = (body && typeof body.project === 'string') ? body.project : '';
+  const guarded = (said) => res.status(200).json({ reply: said, tools: [], next: [], version: VERSION, say: voice.ticket(said) || undefined, guarded: true });
+  if (guard.secret(card) || guard.secret(project || '')) return guarded(guard.CARD_WARNING);
+  const newest = messages.length - 1;
+  if (guard.secret(messages[newest].content)) return guarded(guard.SECRET_WARNING);
+  messages.forEach((m) => { if (guard.secret(m.content)) m.content = guard.HELD_TURN; });
+  for (let held; (held = guard.heldTurns(messages));) {
+    if (held.indexOf(newest) >= 0) return guarded(guard.SECRET_WARNING);
+    held.forEach((i) => { messages[i].content = guard.HELD_TURN; });
+  }
+
   const last = messages[messages.length - 1].content.trim();
 
   /* server-handled skill: /human-support */
   if (/^\/human[-_ ]?support\b/i.test(last)) {
     /* the limiter comes first here too: this path posts into the team's group, so it is the last one to leave open */
     if (!isMcp) { const held = limited(clientIp(req)); if (held) return res.status(429).json({ error: held }); }
-    const reply = await humanSupport(last.replace(/^\/human[-_ ]?support\b/i, '').trim(), isMcp ? 'mcp' : 'web', isMcp ? 'team' : clientIp(req));
-    return res.status(200).json({ reply, skill: 'human-support' });
+    /* the note goes into the team's group with its addresses, signatures and signed lines masked (door-03, cross-02) */
+    const raw = last.replace(/^\/human[-_ ]?support\b/i, '').trim(), note = guard.redact(raw);
+    const reply = await humanSupport(note, isMcp ? 'mcp' : 'web', isMcp ? 'team' : clientIp(req));
+    return res.status(200).json({ reply: reply + (note !== guard.unseen(raw) ? '\n\nI took the address, signature or signed line out of your note before it went to the team\'s group, which anyone in it can read.' : ''), skill: 'human-support' });
   }
 
   if (!isMcp) {
@@ -103,10 +135,6 @@ module.exports = async (req, res) => {
   }
 
   const page = (body && typeof body.page === 'string') ? body.page.replace(/[^a-z/-]/gi, '').slice(0, 24) : null;
-  /* the project card — the builder's own note about their build, kept on THEIR device.
-     It rides in, shapes the answer, and is never stored: read, used, gone. */
-  const project = (body && typeof body.project === 'string')
-    ? body.project.replace(/[\u0000-\u001F\u007F]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 420) : null;
   /* 4000 is headroom, not spend: the fast mind reasons before it writes, and at 2600 a long
      artifact (a one-page direction, a Wave card) ran out mid-card with ~2,200 tokens spent
      thinking. Tokens are billed as used, so a short answer costs the same. */
@@ -131,7 +159,7 @@ module.exports = async (req, res) => {
   const done = out.error ? { error: out.error, trace: trace || undefined }
     : { reply: out.reply, tools: out.tools || [], depth: out.depth || null,
       next: out.next || [], model: out.model, usage: out.usage, version: VERSION, motion: out.motion || null, say: voice.ticket(out.reply) || undefined,
-      schemaFixed: out.schemaFixed || undefined, unitsFixed: out.unitsFixed || undefined, textCalls: out.textCalls || undefined, trace: trace || undefined };   /* how many schema rules the gate caught and she fixed */
+      schemaFixed: out.schemaFixed || undefined, unitsFixed: out.unitsFixed || undefined, tallyFixed: out.tallyFixed || undefined, textCalls: out.textCalls || undefined, trace: trace || undefined };   /* how many schema rules the gate caught and she fixed */
   if (streaming) { say(Object.assign({ t: out.error ? 'error' : 'done' }, done)); return res.end(); }
   return res.status(out.error ? 502 : 200).json(done);
 };

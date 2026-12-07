@@ -77,12 +77,14 @@ function parse(text, now, cmd, opts) {
    forged update could name the team group and a lead. Telegram sends webhooks only from
    149.154.160.0/20 and 91.108.4.0/22 (core.telegram.org/bots/webhooks); an hour is logged only
    from there. The address is Vercel's, which a client cannot set. */
-function ip4(s) { const p = String(s || '').trim().split('.'); if (p.length !== 4) return null; let n = 0; for (const x of p) { const v = +x; if (!(v >= 0 && v <= 255) || x === '') return null; n = n * 256 + v; } return n; }
+/* each part is one to three decimal digits, so 0x95, a space inside a part or an empty part is no address (door-15) */
+function ip4(s) { const p = String(s || '').trim().split('.'); if (p.length !== 4) return null; let n = 0; for (const x of p) { if (!/^\d{1,3}$/.test(x)) return null; const v = +x; if (v > 255) return null; n = n * 256 + v; } return n; }
 function inNet(n, base, bits) { const b = ip4(base), m = Math.pow(2, 32 - bits); return Math.floor(n / m) === Math.floor(b / m); }
+/* only Vercel's own header: x-real-ip and x-forwarded-for can come from elsewhere where Vercel does not set them, and a
+   trust decision never falls back to them (door-15) */
 function srcIp(req) {
   const h = (req && req.headers) || {};
-  const raw = h['x-vercel-forwarded-for'] || h['x-real-ip'] || String(h['x-forwarded-for'] || '').split(',')[0];
-  return String(raw || '').trim().replace(/^::ffff:/, '');
+  return String(h['x-vercel-forwarded-for'] || '').split(',')[0].trim().replace(/^::ffff:/, '');
 }
 function fromTelegram(req) {
   const n = ip4(srcIp(req));

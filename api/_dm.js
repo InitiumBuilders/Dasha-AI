@@ -12,6 +12,7 @@
 const { xGet, xPost } = require('./_x.js');
 const { askDasha } = require('./_brain.js');
 const { humanSupport } = require('./_brain.js');
+const guard = require('./_guard.js');   /* keys, recovery phrases, signatures, PAXT lines and addresses, found by code */
 
 const MAX_REPLIES_PER_RUN = 5;      // credit + rate guard
 const LOOKBACK_MIN = 180;           // don't answer a conversation the world has moved on from
@@ -86,8 +87,13 @@ async function runDMs(me, opts) {
     const handle = (users.find((u) => u.id === w.sender) || {}).username || null;
     let reply;
 
-    if (/\/human[-_ ]?support\b/i.test(w.text)) {
-      reply = await humanSupport('@' + (handle || w.sender) + ' via X DM: ' + w.text.slice(0, 400), 'x-dm', String(w.sender));
+    /* THE KEY GUARD on X too (cross-07, RT-dasha-05): a private key or a recovery phrase gets the warning and reaches
+       neither the model nor the team's group, and a support note goes with its addresses, signatures and signed lines
+       masked (cross-02). Nothing caught is repeated or logged. */
+    if (guard.secret(w.text)) {
+      reply = guard.SECRET_WARNING + '\n\nYou can delete your message from this chat too.';
+    } else if (/\/human[-_ ]?support\b/i.test(w.text)) {
+      reply = await humanSupport((handle ? '@' + handle : 'an X account') + ' via X DM: ' + guard.redact(w.text).slice(0, 400), 'x-dm', String(w.sender));
     } else {
       const out = await askDasha([{ role: 'user', content: w.text.slice(0, 6000) }], { surface: 'x-dm', maxTokens: 2400 });
       if (out.error) { done.push({ conversation: w.conversation, skipped: out.error }); continue; }

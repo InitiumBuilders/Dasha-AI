@@ -1,6 +1,9 @@
 /* /api/paxt : the open record of a PAXT (api/_paxt.js does the work).
      GET  /api/paxt            the records there are
      GET  /api/paxt?id=<id>    one record: its document, its hash, every signed line, and the count
+     GET  /api/paxt?electorate=voting (or owner)   every address that speaks for that voice, with its votes, for the
+                               page to search on the visitor's own device. One file for everyone, kept at the edge
+                               for ten minutes; no request names an address.
      POST /api/paxt            { address, line, sig } adds one signed line; with { doc } it opens a new record
    Everything here is public by design: a vote that anyone can check is a vote anyone can read. */
 const paxt = require('./_paxt.js');
@@ -13,6 +16,16 @@ function limited(ip) {
   if (arr.length >= PER_HOUR) return true;
   arr.push(now); hits.set(ip, arr);
   if (hits.size > 5000) hits.clear();
+  return false;
+}
+/* reads are bounded per caller too: every one reads GitHub with the token the ledgers and every PAXT write use (S-05) */
+const reads = new Map();
+const READS_PER_MINUTE = 60;
+function readsLimited(ip) {
+  const now = Date.now(), arr = (reads.get(ip) || []).filter((t) => now - t < 60e3);
+  if (arr.length >= READS_PER_MINUTE) { reads.set(ip, arr); return true; }
+  arr.push(now); reads.set(ip, arr);
+  if (reads.size > 5000) reads.clear();
   return false;
 }
 function clientIp(req) {
@@ -28,6 +41,12 @@ module.exports = async (req, res) => {
   if (req.method === 'OPTIONS') return res.status(204).end();
   try {
     if (req.method === 'GET') {
+      if (readsLimited(clientIp(req))) { res.setHeader('Cache-Control', 'no-store'); return res.status(429).json({ ok: false, error: 'That is a lot of reads from one place. Try again in a minute.' }); }
+      if (req.query && req.query.electorate) {
+        const out = await paxt.electorateFile(String(req.query.electorate).toLowerCase());
+        res.setHeader('Cache-Control', out.status === 200 ? 'public, s-maxage=600' : 'no-store');
+        return res.status(out.status).json(out.body);
+      }
       const id = req.query && req.query.id ? String(req.query.id).toLowerCase() : '';
       const out = id ? await paxt.view(id) : await paxt.index();
       res.setHeader('Cache-Control', out.status === 200 ? 'public, max-age=20' : 'no-store');

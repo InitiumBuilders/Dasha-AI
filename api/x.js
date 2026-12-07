@@ -4,6 +4,7 @@
    ?status=1 → config/health report, posts nothing. */
 const { xGet, xPost, botUser, thread } = require('./_x.js');
 const { askDasha } = require('./_brain.js');
+const guard = require('./_guard.js');   /* keys and recovery phrases, found by code: a mention holding one is never read */
 const { buildDigest } = require('./_digest.js');
 const { runDMs } = require('./_dm.js');
 const { runWatch, ballot, snapshot, govData } = require('./_watch.js');
@@ -115,7 +116,9 @@ module.exports = async (req, res) => {
         passingList: s.passing.slice(0, 6).map((p) => ({ title: p.title, net: p.net, url: p.url })),
         /* our own proposal, once it is on the ballot: the pages and the ring show where it stands */
         ours: (function () {
-          const o = s.props.find((p) => /dash[\s_-]*support[\s_-]*team|dashsupport/i.test(p.name + ' ' + p.title));
+          /* the one definition, by the chain name: a stranger's title that says DashSupport no longer gets the team's
+             vote command printed beside its hash on our-proposal.html (RT-dasha-07, the dasha skeptic) */
+          const o = s.props.find(require('./_ours.js').isOurs);
           return o ? { name: o.name, title: o.title, url: o.url, hash: o.hash, net: o.net, short: o.short, passing: o.passing, ask: o.ask, months: o.months, yes: o.yes, no: o.no } : null;
         })(),
       } : null };
@@ -377,7 +380,10 @@ module.exports = async (req, res) => {
     if (!q) continue;
 
     let reply;
-    if (/\/human[-_ ]?support\b/i.test(q)) {
+    if (guard.secret(q)) {
+      /* a private key or a recovery phrase in a public post never reaches the model and is never repeated (cross-07) */
+      reply = 'That post looks like it holds a private key or a recovery phrase, so I did not read it. Delete the post now: everyone can see it. If it is real, move the funds to a new wallet you set up yourself. Nobody should ever ask you for one, me included.';
+    } else if (/\/human[-_ ]?support\b/i.test(q)) {
       reply = 'A real person from the Dash Support Team is one message away: t.me/TheDashSupportTEAM — bring what you tried and any exact error text.';
     } else {
       const out = await askDasha([{ role: 'user', content: q.slice(0, 4000) }], { surface: 'x', maxTokens: 2000 });

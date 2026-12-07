@@ -111,7 +111,7 @@
      the person who doesn't know what to ask — which is most people, and the ones a menu fails
      hardest — and the last always reaches a person. */
   var STARTERS = {
-    '/our-proposal': ['What does the 128 DASH pay for?', 'When do votes close?', 'How do masternodes vote on it?'],
+    '/our-proposal': ['What does the 422 DASH pay for?', 'When do votes close?', 'How do masternodes vote on it?'],
     '/dash-alive': ['How do I list my project?', 'What proposals are passing right now?', 'What does Verified mean?'],
     '/reserve': ['How does the Pool work?', 'Who approves an award?', 'Where can I see the transactions?'],
     '/pulse': ['What do these numbers count?', 'What proposals are passing right now?', 'How do I log help I gave a builder?'],
@@ -133,7 +133,7 @@
   }
 
   /* ---- HER VOICE. Two ways to hear a reply. When the team's voice is switched on, the server reads her own reply
-     in the Honor voice, and it will read nothing else: each reply comes with a ticket only the server can make.
+     in the Navia voice, and it will read nothing else: each reply comes with a ticket only the server can make.
      Otherwise, and whenever that fails, the device's own voice reads it and nothing leaves the device.
      One reply plays at a time. ---- */
   var VO = { run: 0, audio: null, url: null, server: null, onState: null };
@@ -183,7 +183,7 @@
         return r.blob().then(function (b) { return { blob: b, parts: n }; });
       });
   }
-  function voHonor(text, ticket, run, done) {
+  function voNavia(text, ticket, run, done) {
     var nextP = null;
     function play(i, got) {
       if (run !== VO.run) return;
@@ -209,7 +209,7 @@
     var run = VO.run; VO.onState = onState || null;
     function done() { if (run !== VO.run) return; var f = VO.onState; VO.onState = null; if (f) f(false); }
     if (onState) onState(true);
-    if (ticket && VO.server !== false) voHonor(text, ticket, run, done); else voDevice(text, run, done);
+    if (ticket && VO.server !== false) voNavia(text, ticket, run, done); else voDevice(text, run, done);
   }
   function voCan(ticket) { return !!ticket || !!(window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined'); }
   /* asked once, the first time someone opens the voice panel: is the team's voice switched on? */
@@ -338,7 +338,7 @@
       vBtn.classList.toggle('on', call.on || on);
       vNote.textContent = note || '';
       vHow.textContent = (VO.server === true
-        ? 'Her voice is Honor, made with ElevenLabs. A reply you listen to is sent to ElevenLabs as text, and nothing else is.'
+        ? 'Her voice is Navia, made with ElevenLabs. A reply you listen to is sent to ElevenLabs as text, and nothing else is.'
         : 'Your device reads with its own voice, and nothing leaves your device for it.')
         + (SR ? ' On a voice call your browser turns your speech into text; Chrome, Edge and Safari may use their maker’s online service for that.'
               : ' Voice calls need Chrome, Edge or Safari. Listening works here.');

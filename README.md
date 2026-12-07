@@ -220,7 +220,7 @@ Start at [CONTRIBUTING.md](CONTRIBUTING.md).
   This is a privacy property before it is a limitation — but plan around it.
 - **She can be wrong.** She is grounded, not infallible. The citation is there so you can
   check her — and you are meant to.
-- **Her voice reads her own words and nothing else.** On DashSupport.Team a reply can be heard in the Honor voice
+- **Her voice reads her own words and nothing else.** On DashSupport.Team a reply can be heard in the Navia voice
   (ElevenLabs). The key lives in the server's environment and is never sent to a browser. Each reply leaves the chat
   endpoint with a ticket, an HMAC of its text, and the voice endpoint reads a text only with its ticket, so it
   cannot be made to read anything she did not say. It answers only the team's own pages and keeps hourly limits.
@@ -262,7 +262,8 @@ api/              the serverless brain, a copy of what runs at dashsupport.team
                   the answer: _brain.js (the loop), _mind.js (the stream), _context.js (what loads),
                   _tools.js and _tools2.js (her nineteen tools), _calc.js (exact sums),
                   _book.js (the Platform book, read through its own search index),
-                  _schemacheck.js and _units.js (the checks on what she writes),
+                  _schemacheck.js, _units.js and _tally.js (the checks on what she writes),
+                  _guard.js (finds a private key or a recovery phrase before the model sees it),
                   _prompt.js (the baked fallback: generated, never hand-edited)
                   the records: _metrics.js, _learn.js, _visions.js, _hours.js, _help.js,
                   _paxt.js and _paxt-core.mjs; her voice: _voice.js
