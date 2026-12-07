@@ -50,7 +50,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": true,
-      "net": 429
+      "net": 428
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -58,7 +58,7 @@
     },
     "dash-intents": {
       "passing": false,
-      "net": 117
+      "net": 116
     },
     "kwvg-core-oct26": {
       "passing": true,
@@ -70,7 +70,7 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 480
+      "net": 481
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
@@ -110,7 +110,7 @@
     },
     "encointerUBI-mean26": {
       "passing": false,
-      "net": -134
+      "net": -135
     }
   },
   "fired": {
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T15:45:17.751Z"
+  "updated": "2026-12-07T16:15:17.708Z"
 }
