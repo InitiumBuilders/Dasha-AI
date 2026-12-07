@@ -54,7 +54,7 @@
     },
     "Optional-Content-Control": {
       "passing": false,
-      "net": 153
+      "net": 152
     },
     "dash-intents": {
       "passing": false,
@@ -62,11 +62,11 @@
     },
     "kwvg-core-oct26": {
       "passing": true,
-      "net": 435
+      "net": 434
     },
     "dashcentral-operations4": {
       "passing": false,
-      "net": 207
+      "net": 208
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
@@ -78,7 +78,7 @@
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 278
+      "net": 277
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
@@ -98,11 +98,11 @@
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
-      "net": -258
+      "net": -259
     },
     "Dash-Italia-Management-2026": {
       "passing": true,
-      "net": 557
+      "net": 558
     },
     "mnowatch-hosting-2026": {
       "passing": true,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T19:15:17.685Z"
+  "updated": "2026-12-07T19:45:17.722Z"
 }
