@@ -58,7 +58,7 @@
     },
     "dash-intents": {
       "passing": false,
-      "net": 103
+      "net": 117
     },
     "kwvg-core-oct26": {
       "passing": true,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T08:15:17.765Z"
+  "updated": "2026-12-07T08:45:17.783Z"
 }
