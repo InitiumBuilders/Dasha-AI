@@ -10,7 +10,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 9
+      "net": 23
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 6
+      "net": 20
     },
     "burn-500-dash": {
       "passing": false,
@@ -50,7 +50,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": true,
-      "net": 415
+      "net": 429
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -62,7 +62,7 @@
     },
     "kwvg-core-oct26": {
       "passing": true,
-      "net": 421
+      "net": 435
     },
     "dashcentral-operations4": {
       "passing": false,
@@ -70,11 +70,11 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 466
+      "net": 480
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
-      "net": 301
+      "net": 287
     },
     "dash-growth-q4-2026": {
       "passing": false,
@@ -82,7 +82,7 @@
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
-      "net": 368
+      "net": 382
     },
     "OrchardPay": {
       "passing": false,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T07:45:17.724Z"
+  "updated": "2026-12-07T08:15:17.765Z"
 }
