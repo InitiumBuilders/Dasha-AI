@@ -10,11 +10,11 @@
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 23
+      "net": 33
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -16
+      "net": -26
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
@@ -26,7 +26,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 29
+      "net": 39
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T18:15:17.765Z"
+  "updated": "2026-12-07T18:45:17.781Z"
 }
