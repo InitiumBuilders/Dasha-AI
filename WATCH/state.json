@@ -82,7 +82,7 @@
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": true,
-      "net": 382
+      "net": 381
     },
     "OrchardPay": {
       "passing": false,
@@ -90,7 +90,7 @@
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 158
+      "net": 157
     },
     "dash-growth-marketing-budget": {
       "passing": true,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-07T19:45:17.722Z"
+  "updated": "2026-12-07T20:15:18.038Z"
 }
