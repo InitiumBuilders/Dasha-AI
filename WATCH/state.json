@@ -18,7 +18,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": -14
+      "net": 14
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 149
+      "net": 177
     },
     "Dash-APAC-November-December": {
       "passing": true,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-08T10:15:17.762Z"
+  "updated": "2026-12-08T10:45:17.726Z"
 }
