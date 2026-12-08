@@ -2,23 +2,23 @@
   "seen": {
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": -9
+      "net": -13
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 33
+      "net": 37
     },
     "dashmarket": {
       "passing": false,
-      "net": 0
+      "net": 8
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -26
+      "net": -30
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 14
+      "net": 10
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -228,5 +228,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-08T11:15:17.686Z"
+  "updated": "2026-12-08T11:45:17.737Z"
 }
