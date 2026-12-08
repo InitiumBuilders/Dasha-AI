@@ -116,7 +116,7 @@
     '/reserve': ['How does the Pool work?', 'Who approves an award?', 'Where can I see the transactions?'],
     '/pulse': ['What do these numbers count?', 'What proposals are passing right now?', 'How do I log help I gave a builder?'],
     '/waves': ['What is a Dash Wave?', 'What are the six bindings?', 'How would my project become a Wave?'],
-    '/proposal-check': ['Help me read my prepare command', 'How do I submit a proposal?', 'When should I submit to be paid next?'],
+    '/proposal-check': ['How do I get my proposal funded?', 'Help me read my prepare command', 'When should I submit to be paid next?'],
     '/tools': ['When do votes close?', 'How do I vote from Dash Core?', 'How does the pass line work?'],
     '/watch': ['Where does the film cover the ask?', 'What is the Dash Waves protocol?', 'When do votes close?'],
     '/design': ['What is in the design library?', 'How do I use a design system with my app?', 'Draft a data contract for my app']

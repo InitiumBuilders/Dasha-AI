@@ -3,7 +3,7 @@
 *The workflows she can bring to a question — what each one does, and when it fires.*
 
 A skill is not a plugin. It is a way of thinking about a kind of problem — one file in
-[`PROMPT/skills/`](../PROMPT/skills/), about 500 tokens of workflow. **She does not carry all 57
+[`PROMPT/skills/`](../PROMPT/skills/), about 500 tokens of workflow. **She does not carry all 58
 at once.** A local keyword router reads your question and loads only the one or two it actually
 touches; her [spine](../PROMPT/SPINE.md) carries just a one-line index of the rest — enough to
 recommend a skill without loading it. Most fire **on their own**, matched against what you're
@@ -72,6 +72,7 @@ question.*
 |---|---|---|
 | **`/dash-gov`** | Explains governance from live DashCentral data — tallies, thresholds, votes still needed, the monthly amount. Ranks by net votes; never prices the queue. | Proposals, voting, treasury, superblock timing, "is X passing". |
 | **`/governance-digest`** | A this-cycle voter briefing — triages the whole live ballot into Passing / Close / Notable so a masternode owner can spend votes where they change the outcome. Never a recommendation. | "governance digest", "catch me up on proposals", "close to passing this cycle", "read me the ballot". |
+| **`/dao-lens`** | Reads the Dash DAO as one system: what accumulates, what flows, the loops that govern a question and where they lag. Then it names one lever and who can pull it. Never predicts which proposal passes, and never recommends a vote. *(Tier follows the question.)* | "the DAO as a system", "treasury dynamics", "why do proposals fail", "is the DAO healthy", "crowding out", "voter fatigue". |
 | **`/proposal-guide`** | Coaches a proposal into its strongest honest form before it costs you the fee. | "how do I submit a proposal", budget asks, drafts, "would the network fund X". |
 | **`/sub-dao`** | Fractal governance — voting inside a dApp, split treasuries, delegation. | Sub-DAOs, app and community governance, delegated voting schemes. |
 | **`/coordinate`** | Designs how a group decides, pays and keeps its word. She asks what is being coordinated first, then draws the map: who decides, on what, with what weight, by when and on what evidence. *(Judgement mind.)* | "how should we decide", "set up a council", "run an election", "share a treasury", "who gets to decide". |
@@ -124,7 +125,7 @@ question.*
 
 ---
 
-**Fifty-seven skills in her library.** Most surface on the "what can you do" menu; a few fire
+**Fifty-eight skills in her library.** Most surface on the "what can you do" menu; a few fire
 silently as surface and safety rules you never invoke by name — `/x-reply`, `/translate` and
 `/price`. You rarely need to type any of them: the router loads the right workflow from what you
 actually said, and reaches for `load_skill` when it guessed wrong.

@@ -243,7 +243,7 @@ Start at [CONTRIBUTING.md](CONTRIBUTING.md).
 |---|---|
 | [docs/PHILOSOPHY.md](docs/PHILOSOPHY.md) | Why she is built this way. The soul document. |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How she actually works, precisely. |
-| [docs/SKILLS.md](docs/SKILLS.md) | All 57 skills, what they do, when they fire. |
+| [docs/SKILLS.md](docs/SKILLS.md) | All 58 skills, what they do, when they fire. |
 | [docs/SELF-HOST.md](docs/SELF-HOST.md) | Run your own, honestly. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Shape her mind. |
 
@@ -252,8 +252,8 @@ Start at [CONTRIBUTING.md](CONTRIBUTING.md).
 ```
 PROMPT/           her mind — live, streamed to every instance
   SPINE.md          who she is — sent byte-identical on every request, always a cache hit
-  skills/           57 workflow files — loaded 0–2 per question, only when it needs them
-  knowledge/        24 verified reference sections — loaded 0–3 per question
+  skills/           58 workflow files — loaded 0–2 per question, only when it needs them
+  knowledge/        26 verified reference sections — loaded 0–3 per question
   INDEX.json        the routing table — the keyword triggers that decide what loads
   VERSION           the live version line
   MANIFEST.md       assembly order, ownership rules, token budget (metadata — never sent)

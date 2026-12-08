@@ -25,8 +25,8 @@ and never reaches a browser.
 ## What this repository holds
 
 `api/`, `web/` and `scripts/` are a copy of the code the Dash Support Team runs at
-[www.dashsupport.team](https://www.dashsupport.team). The copy was last taken on 7 December
-2026, from the build that serves mind v2.15.31. `GET /api/chat` on the live site reports the
+[www.dashsupport.team](https://www.dashsupport.team). The copy was last taken on 8 December
+2026, from the build that serves mind v2.16.0. `GET /api/chat` on the live site reports the
 version it runs and the tools it has, so you can compare.
 
 | File | What it does |
@@ -90,7 +90,7 @@ https://raw.githubusercontent.com/InitiumBuilders/Dasha-AI/main/PROMPT/
     VERSION           the version line
 ```
 
-At v2.15.31 the spine is 81,444 characters and the library holds 57 skills and 24 reference
+At v2.16.0 the spine is 82,463 characters and the library holds 58 skills and 26 reference
 sections. The spine carries her identity, her safety rules, the tool contracts, the answer shape
 and an index of every skill, so she can recommend a skill without loading it.
 
@@ -148,12 +148,12 @@ curl https://www.dashsupport.team/api/chat
     "routing": "…", "freshness": "…"
   },
   "mind": {
-    "version": "v2.15.31 (live)",   // "(live)" from the repo, "(baked)" from the fallback
+    "version": "v2.16.0 (live)",   // "(live)" from the repo, "(baked)" from the fallback
     "origin": "github",            // the runtime naming this repo as its source
-    "spineChars": 81444,
-    "library": { "skills": 57, "knowledge": 24 },
+    "spineChars": 82463,
+    "library": { "skills": 58, "knowledge": 26 },
     "loading": "spine always + only the skill/reference the question touches",
-    "baked": "v2.15.31"
+    "baked": "v2.16.0"
   },
   "learning": { "publicBoard": true, "teamChannel": true, "note": "…" },
   "analytics": { "store": "…", "principle": "…", "publicPulse": "…", "teamPulse": "…" },
