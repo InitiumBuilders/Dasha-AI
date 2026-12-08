@@ -1,5 +1,9 @@
 {
   "seen": {
+    "DCG-Operations-Dec-26-Mar-27": {
+      "passing": false,
+      "net": 0
+    },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
       "net": -13
@@ -224,9 +228,10 @@
     "new:1-DSHSTL-FieldSales_EfficiencyEngine": "2026-12-05T20:45:24.183Z",
     "new:BD-Startups-for-Dash-Platform-and-Events": "2026-12-06T15:15:20.171Z",
     "new:mnowatch-hosting-2027": "2026-12-06T15:15:20.171Z",
-    "new:dashmarket": "2026-12-07T01:15:17.738Z"
+    "new:dashmarket": "2026-12-07T01:15:17.738Z",
+    "new:DCG-Operations-Dec-26-Mar-27": "2026-12-08T12:45:20.204Z"
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-08T12:15:17.742Z"
+  "updated": "2026-12-08T12:45:20.204Z"
 }
