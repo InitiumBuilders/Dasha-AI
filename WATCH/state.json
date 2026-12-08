@@ -1,12 +1,12 @@
 {
   "seen": {
-    "DCG-Operations-Dec-26-Mar-27": {
-      "passing": false,
-      "net": 35
-    },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
       "net": 0
+    },
+    "DCG-Operations-Dec-26-Mar-27": {
+      "passing": false,
+      "net": 35
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -238,5 +238,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-08T20:45:20.709Z"
+  "updated": "2026-12-08T21:15:17.988Z"
 }
