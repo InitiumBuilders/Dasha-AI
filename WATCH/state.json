@@ -6,7 +6,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 45
+      "net": 49
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -238,5 +238,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-09T09:15:17.707Z"
+  "updated": "2026-12-09T09:45:17.750Z"
 }
