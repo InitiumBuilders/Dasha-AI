@@ -6,15 +6,15 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 54
+      "net": 70
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": -14
+      "net": -18
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 52
+      "net": 56
     },
     "dashmarket": {
       "passing": false,
@@ -22,11 +22,11 @@
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -38
+      "net": -42
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 36
+      "net": 32
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -238,5 +238,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-10T10:45:17.963Z"
+  "updated": "2026-12-10T11:15:17.956Z"
 }
