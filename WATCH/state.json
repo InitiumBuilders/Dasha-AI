@@ -10,7 +10,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": -18
+      "net": -19
     },
     "mnowatch-hosting-2027": {
       "passing": false,
@@ -18,7 +18,7 @@
     },
     "dashmarket": {
       "passing": false,
-      "net": 25
+      "net": 26
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -64
+      "net": -65
     },
     "fly-coins": {
       "passing": false,
@@ -238,5 +238,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-10T22:15:17.840Z"
+  "updated": "2026-12-10T22:45:17.711Z"
 }
