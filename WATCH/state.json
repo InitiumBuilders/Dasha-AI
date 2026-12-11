@@ -1,8 +1,12 @@
 {
   "seen": {
+    "TheDashSupportTeam": {
+      "passing": false,
+      "net": -4
+    },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 7
+      "net": 3
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
@@ -234,9 +238,10 @@
     "new:mnowatch-hosting-2027": "2026-12-06T15:15:20.171Z",
     "new:dashmarket": "2026-12-07T01:15:17.738Z",
     "new:DCG-Operations-Dec-26-Mar-27": "2026-12-08T12:45:20.204Z",
-    "new:Dash-Crowdinvest-Fund-Dash-Builders": "2026-12-08T20:45:20.709Z"
+    "new:Dash-Crowdinvest-Fund-Dash-Builders": "2026-12-08T20:45:20.709Z",
+    "new:TheDashSupportTeam": "2026-12-11T02:45:21.791Z"
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-11T02:15:17.692Z"
+  "updated": "2026-12-11T02:45:21.791Z"
 }
