@@ -34,6 +34,18 @@
         "mnowatch-hosting-2026",
         "dashcentral-operations3"
       ]
+    },
+    "2592096": {
+      "seenAt": "2026-12-11T20:10:19.809Z",
+      "funded": [
+        "Dash-APAC-November-December",
+        "kwvg-core-oct26",
+        "DASH-MULTILINGUAL-EXPANSION_Q4",
+        "BTCBACKPORTSVIJAY_04",
+        "dash-growth-marketing-budget",
+        "Dash-Italia-Management-2026",
+        "mnowatch-hosting-2026"
+      ]
     }
   },
   "entries": {
@@ -70,10 +82,11 @@
       "firstSeen": "2026-07-23T16:49:08.018Z",
       "cyclesFunded": [
         "2525632",
-        "2542248"
+        "2542248",
+        "2592096"
       ],
       "totalPays": 12,
-      "remaining": 5
+      "remaining": 2
     },
     "mnowatch-hosting-2026": {
       "name": "mnowatch-hosting-2026",
@@ -83,7 +96,8 @@
       "firstSeen": "2026-07-23T16:49:08.018Z",
       "cyclesFunded": [
         "2525632",
-        "2542248"
+        "2542248",
+        "2592096"
       ],
       "totalPays": 12,
       "remaining": 12
@@ -259,6 +273,66 @@
       ],
       "totalPays": 1,
       "remaining": 1
+    },
+    "Dash-APAC-November-December": {
+      "name": "Dash-APAC-November-December",
+      "title": "Dash APAC+ November-December",
+      "owner": "ravenor",
+      "ask": 150,
+      "firstSeen": "2026-12-11T20:10:19.809Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 2,
+      "remaining": 1
+    },
+    "kwvg-core-oct26": {
+      "name": "kwvg-core-oct26",
+      "title": "Funding kwvg for development (Oct 26 - Dec 26)",
+      "owner": "kwvg",
+      "ask": 105,
+      "firstSeen": "2026-12-11T20:10:19.809Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 3,
+      "remaining": 2
+    },
+    "DASH-MULTILINGUAL-EXPANSION_Q4": {
+      "name": "DASH-MULTILINGUAL-EXPANSION_Q4",
+      "title": "DASH MULTILINGUAL EXPANSION Q4",
+      "owner": "VONNY",
+      "ask": 60,
+      "firstSeen": "2026-12-11T20:10:19.809Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 4,
+      "remaining": 3
+    },
+    "BTCBACKPORTSVIJAY_04": {
+      "name": "BTCBACKPORTSVIJAY_04",
+      "title": "New Dash Core – Monthly Maintenance, Cleanup & Upstream Backports (Independent Backporting Proposal)​",
+      "owner": "Cryptotura",
+      "ask": 55,
+      "firstSeen": "2026-12-11T20:10:19.809Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 6,
+      "remaining": 5
+    },
+    "dash-growth-marketing-budget": {
+      "name": "dash-growth-marketing-budget",
+      "title": "Dash Growth Marketing Budget: 2026 Year-End Push",
+      "owner": "the_desert_lynx",
+      "ask": 200,
+      "firstSeen": "2026-12-11T20:10:19.809Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 6,
+      "remaining": 3
     }
   }
 }
