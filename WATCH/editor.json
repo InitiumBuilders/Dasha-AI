@@ -4,7 +4,7 @@
     "acct:2026-07-23": "2026-07-23T16:49:09.704Z",
     "foundry": "2026-08-04T08:10:44.862Z",
     "foundry:2026-07-23": "2026-07-23T17:10:06.161Z",
-    "evolve": "2026-08-20T08:12:48.042Z",
+    "evolve": "2026-12-11T20:12:22.094Z",
     "evolve:v2.5.0": "2026-07-23T19:32:34.578Z",
     "treasury": "2026-08-21T20:11:43.814Z",
     "treasury:2525632": "2026-07-23T20:12:06.826Z",
@@ -30,7 +30,7 @@
     "foundry:2026-07-26": "2026-07-26T08:10:23.963Z",
     "ballot:2026-07-26": "2026-07-26T16:10:23.784Z",
     "foundry:2026-07-27": "2026-07-27T08:10:23.669Z",
-    "release": "2026-08-18T08:10:35.104Z",
+    "release": "2026-12-11T20:12:22.094Z",
     "release:dashpay/platform:v4.1.0": "2026-07-27T16:10:24.301Z",
     "ballot:2026-07-27": "2026-07-27T16:10:24.301Z",
     "discussion:2026-07-27": "2026-07-27T20:10:23.892Z",
@@ -215,22 +215,14 @@
     "flip:dash-growth-q4-2026:out:2542248": "2026-09-14T08:10:17.674Z",
     "forecast:2026-09-14": "2026-09-14T12:10:17.405Z",
     "nextmove:2026-09-14": "2026-09-14T16:10:43.625Z",
-    "distinct:2026-09-14": "2026-09-14T20:10:28.824Z"
+    "distinct:2026-09-14": "2026-09-14T20:10:28.824Z",
+    "release:dashpay/dash:v24.0.6": "2026-12-11T20:12:22.094Z",
+    "evolve:v2.16.0": "2026-12-11T20:12:22.094Z"
   },
-  "day": "2026-09-14",
-  "spent": 5,
-  "lastKind": "distinct",
+  "day": "2026-12-11",
+  "spent": 2,
+  "lastKind": "evolve",
   "log": [
-    {
-      "at": "2026-08-13T12:10:35.346Z",
-      "kind": "ballot",
-      "key": "ballot:2026-08-13"
-    },
-    {
-      "at": "2026-08-14T23:10:34.652Z",
-      "kind": "forecast",
-      "key": "forecast:2026-08-14"
-    },
     {
       "at": "2026-08-15T08:10:34.440Z",
       "kind": "ballot",
@@ -920,14 +912,26 @@
       "kind": "distinct",
       "key": "distinct:2026-09-14",
       "door": "clear-eyes-full-heart"
+    },
+    {
+      "at": "2026-12-11T20:12:22.094Z",
+      "kind": "release",
+      "key": "release:dashpay/dash:v24.0.6",
+      "door": "clear-eyes-full-heart"
+    },
+    {
+      "at": "2026-12-11T20:12:22.094Z",
+      "kind": "evolve",
+      "key": "evolve:v2.16.0",
+      "door": "thrive"
     }
   ],
   "doorLog": [
-    "clear-eyes",
     "dash-alive",
     "thrive",
     "thrive",
     "arise",
-    "clear-eyes-full-heart"
+    "clear-eyes-full-heart",
+    "thrive"
   ]
 }
