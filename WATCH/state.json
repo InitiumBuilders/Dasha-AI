@@ -2,11 +2,11 @@
   "seen": {
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -12
+      "net": -16
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 3
+      "net": -1
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
@@ -243,5 +243,5 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-11T08:15:17.663Z"
+  "updated": "2026-12-11T08:45:17.855Z"
 }
