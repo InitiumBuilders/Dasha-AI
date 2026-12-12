@@ -10,15 +10,15 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 209
+      "net": 217
     },
     "dashmarket": {
       "passing": false,
-      "net": 37
+      "net": 45
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 215
+      "net": 223
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -90,7 +90,7 @@
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 277
+      "net": 285
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
@@ -245,7 +245,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 5,
-  "updated": "2026-12-12T21:45:17.780Z",
+  "updated": "2026-12-12T22:15:17.667Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
