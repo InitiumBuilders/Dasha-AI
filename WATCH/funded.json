@@ -44,7 +44,8 @@
         "BTCBACKPORTSVIJAY_04",
         "dash-growth-marketing-budget",
         "Dash-Italia-Management-2026",
-        "mnowatch-hosting-2026"
+        "mnowatch-hosting-2026",
+        "dash-growth-q4-2026"
       ]
     }
   },
@@ -332,6 +333,18 @@
         "2592096"
       ],
       "totalPays": 6,
+      "remaining": 3
+    },
+    "dash-growth-q4-2026": {
+      "name": "dash-growth-q4-2026",
+      "title": "Dash Growth Q4 2026: Growth Marketing and Business Development",
+      "owner": "the_desert_lynx",
+      "ask": 530,
+      "firstSeen": "2026-12-12T23:10:19.816Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 4,
       "remaining": 3
     }
   }
