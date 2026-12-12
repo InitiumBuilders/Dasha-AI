@@ -30,7 +30,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 283
+      "net": 291
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 49
+      "net": 150
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -58,7 +58,7 @@
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 177
+      "net": 178
     },
     "Dash-APAC-November-December": {
       "passing": false,
@@ -66,7 +66,7 @@
     },
     "Optional-Content-Control": {
       "passing": false,
-      "net": 152
+      "net": 153
     },
     "dash-intents": {
       "passing": false,
@@ -98,7 +98,7 @@
     },
     "OrchardPay": {
       "passing": false,
-      "net": 173
+      "net": 274
     },
     "Dash-communities-without-censorship": {
       "passing": false,
@@ -246,7 +246,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-12T22:45:17.716Z",
+  "updated": "2026-12-12T23:15:17.940Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -300,6 +300,16 @@
     },
     {
       "t": "2026-12-12T16:45:18.159Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 10,
+      "no": 41,
+      "net": -31,
+      "short": 345,
+      "passing": false
+    },
+    {
+      "t": "2026-12-12T23:15:17.940Z",
       "name": "TheDashSupportTeam",
       "cycle": "2592096",
       "yes": 10,
