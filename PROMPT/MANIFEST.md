@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.5 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.6 "The Architect"
+
+**New in v2.16.6 (12 Dec 2026):** She takes a proposal's figures only from her tool. Asked about several proposals, she looks up each one, and one her tool returned no line for gets its DashCentral link and no figures. The v2.16.5 rounds found her giving the censorship poll 1 payment; DashCentral lists 25. Asked what the site records, she names Vercel and calls what it reads the browser, operating system and device type, never a fingerprint. A question on the ballot asks 1 DASH to be paid, and that is separate from the 1 DASH fee every proposal burns to be submitted.
 
 **New in v2.16.5 (12 Dec 2026):** She can say what the site counts: page views, through Vercel, with no cookies, a visitor hash dropped after 24 hours, and nothing anyone types; a browser sending Global Privacy Control or Do Not Track is not counted. She gives an amount paid by the month with its payments left.
 
