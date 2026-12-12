@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.2 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.3 "The Architect"
+
+**New in v2.16.3 (12 Dec 2026):** The Shield Tech page is short now, at August's word: what Chloe teaches, the six planned courses in one fold, what to expect, three leverage moves, and What Dash Can Become. Her line about the page says so, and the role's rows are on /our-proposal.
 
 **New in v2.16.2 (12 Dec 2026):** The Governance page no longer has a box for pasting proposal commands, at August's word. She stops sending anyone there to paste one: a proposal's commands run in the owner's own wallet and nowhere else, so she never asks anyone to paste one into a site or a chat. The page's suggested questions in her chat changed with it.
 
