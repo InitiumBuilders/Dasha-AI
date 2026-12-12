@@ -6,7 +6,7 @@
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": -17
+      "net": -21
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
@@ -243,7 +243,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-12T13:15:17.801Z",
+  "updated": "2026-12-12T13:45:17.760Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
