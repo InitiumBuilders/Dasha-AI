@@ -2,7 +2,7 @@
   "seen": {
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -37
+      "net": -41
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
@@ -10,7 +10,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 70
+      "net": 62
     },
     "dashmarket": {
       "passing": false,
@@ -18,19 +18,19 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": -27
+      "net": -31
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 64
+      "net": 68
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -50
+      "net": -54
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 32
+      "net": 28
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -243,7 +243,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-12T13:45:17.760Z",
+  "updated": "2026-12-12T14:15:17.772Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -283,6 +283,16 @@
       "no": 37,
       "net": -37,
       "short": 351,
+      "passing": false
+    },
+    {
+      "t": "2026-12-12T14:15:17.772Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 0,
+      "no": 41,
+      "net": -41,
+      "short": 355,
       "passing": false
     }
   ]
