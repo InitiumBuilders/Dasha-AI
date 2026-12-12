@@ -10,11 +10,11 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 208
+      "net": 209
     },
     "dashmarket": {
       "passing": false,
-      "net": 36
+      "net": 37
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -22,7 +22,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 214
+      "net": 215
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -50,7 +50,7 @@
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 20
+      "net": 19
     },
     "burn-500-dash": {
       "passing": false,
@@ -94,7 +94,7 @@
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
-      "net": 245
+      "net": 229
     },
     "OrchardPay": {
       "passing": false,
@@ -245,7 +245,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 5,
-  "updated": "2026-12-12T20:45:17.753Z",
+  "updated": "2026-12-12T21:15:17.881Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
