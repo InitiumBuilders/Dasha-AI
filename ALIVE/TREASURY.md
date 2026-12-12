@@ -14,7 +14,7 @@ funds move. Live balances land in `treasury.json` (refreshed hourly by the cron)
 ## The flows
 
 1. **FOR-votes** → the project's own address, directly. Non-custodial by design.
-2. **Listing fees (2 DASH) · Advises (0.25) · Against-votes (1+)** → a fresh derived
+2. **Listing fees (0.2 DASH since December 12, 2026; 2 DASH before) · Advises (0.25) · Against-votes (1+)** → a fresh derived
    invoice address, credited on InstantSend lock, recorded in `ledger.json` with
    `(txid, vout)` uniqueness.
 3. **Direct contributions** (the /reserve page) → straight to the cold reserve.

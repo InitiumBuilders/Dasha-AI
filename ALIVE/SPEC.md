@@ -5,7 +5,7 @@
 
 ## The features (complete list)
 1. **DashCentral ingestion** — every active proposal auto-listed with everything DashCentral shows (title, owner, amounts, yes/no/abstain, passing status, deadlines, payments remaining, URL) + live/approved indicators.
-2. **Submit-a-project form** — complete: name, one-liner, description, category, links, the project's own Dash address (its voting/tipping address), optional Evo username, contact. **Listing fee: 2 DASH** = the application for review; reviewed by the team → **"DST Verified" badge** (Dash Support Team Verified).
+2. **Submit-a-project form** — complete: name, one-liner, description, category, links, the project's own Dash address (its voting/tipping address), optional Evo username, contact. **Listing fee: 2 DASH** = the application for review; reviewed by the team → **"DST Verified" badge** (Dash Support Team Verified). Since December 12, 2026, the listing fee is 0.2 DASH.
 3. **Voting = crowdfunding (non-custodial).** Vote FOR by sending **≥ 1 DASH directly to the project's own address** — votes = floor(total DASH received there). The community funds what it believes in; we only count, never touch. Vote AGAINST via a derived pool address — against-votes are weighed in the score and the DASH lands in the **DST Pool**.
 4. **"Dash Aligned" score** — the public DAO-approval weight per project: votes for − against, advise engagement, verification — formula published, measured over time.
 5. **Advise, not comments** — the comment section is called **Advise**: guidance, tips, direction (the support ethos; Dash Advise = a community core team). **0.25 DASH per Advise** (anti-spam + engagement score + funds the pool).
