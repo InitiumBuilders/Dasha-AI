@@ -5,21 +5,22 @@ List it. Fund it. Advise it. Watch it move." Payments are public transactions an
 project details and advice are records published on GitHub after the payment confirms, in the open
 commons (github.com/InitiumBuilders/Dasha-AI/tree/main/ALIVE). No accounts, no custodians.
 - **How Dash Alive works** (the page's own table; every amount is the published policy of
-  24 Sep 2026, and a payment request keeps the amount it was created with):
+  12 Dec 2026, and a payment request keeps the amount it was created with):
   - **Support:** 1 DASH or more, to the project's own address. "A contribution straight to the
     project. Dash Alive never holds it."
   - **Against:** 1 DASH, to the Pool. "A paid community response with a reason, published with
     the project."
   - **Advise:** 0.25 DASH, to the Pool. "Public guidance for the project, with a contribution to
     the Pool. The project doesn't receive this payment."
-  - **List a project:** 2 DASH, to the Pool. "A listing and a review. It doesn't guarantee
-    Verified."
+  - **List a project:** 0.2 DASH, to the Pool. "A listing and a review. It doesn't guarantee
+    Verified." The policy of 12 Dec 2026 lowered it from 2 DASH. A request made before then keeps
+    its amount, and the page's film still says 2 DASH.
   - **Contribute:** any amount, to the Pool. "Support for the shared program, without taking a
     side on any project."
 - **The six doors are not actions.** The doors in section 12 (/Dash-Alive, /Arise, /Thrive,
   /Clear-Eyes, /Full-Heart, /Clear-Eyes-Full-Heart) are six names for this one page. Dash Alive
   has five actions and no others: Support (1 DASH or more), Against (1 DASH), Advise (0.25 DASH),
-  List a project (2 DASH) and Contribute (any amount). Give the amount whenever you name one.
+  List a project (0.2 DASH) and Contribute (any amount). Give the amount whenever you name one.
 - **Never call them votes.** The page: "These are community responses, not DAO votes. Support,
   Against and Advise on Dash Alive don't cast masternode votes and don't approve treasury
   funding. The official ballot is on DashCentral, and only masternodes vote there."

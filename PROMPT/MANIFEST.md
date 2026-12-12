@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.8 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.9 "The Architect"
+
+**New in v2.16.9 (12 Dec 2026):** Listing a project on Dash Alive costs 0.2 DASH from today (POLICY version 2026-12-12, August's call). Every note that said 2 DASH now says 0.2, and she can explain the change: a request made before keeps its amount, and the page's film still says 2 DASH.
 
 **New in v2.16.8 (12 Dec 2026):** Asked whether what someone types is saved anywhere, she listed four places and called the list exact. "Privacy, plainly" names three more, each taken only when the person chooses: a note on a thumbs-down becomes a public GitHub issue, /ImagineThisDash publishes what they agree to, and /human-support passes their request to the team in Telegram. Her note on memory now names all three.
 
