@@ -10,7 +10,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 72
+      "net": 208
     },
     "dashmarket": {
       "passing": false,
@@ -22,7 +22,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 78
+      "net": 214
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -30,11 +30,11 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 38
+      "net": 174
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": 55
+      "net": -81
     },
     "c2pool-daemonless-dash": {
       "passing": false,
@@ -61,8 +61,8 @@
       "net": 177
     },
     "Dash-APAC-November-December": {
-      "passing": true,
-      "net": 428
+      "passing": false,
+      "net": 292
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -93,8 +93,8 @@
       "net": 277
     },
     "BTCBACKPORTSVIJAY_04": {
-      "passing": true,
-      "net": 381
+      "passing": false,
+      "net": 245
     },
     "OrchardPay": {
       "passing": false,
@@ -239,11 +239,13 @@
     "new:dashmarket": "2026-12-07T01:15:17.738Z",
     "new:DCG-Operations-Dec-26-Mar-27": "2026-12-08T12:45:20.204Z",
     "new:Dash-Crowdinvest-Fund-Dash-Builders": "2026-12-08T20:45:20.709Z",
-    "new:TheDashSupportTeam": "2026-12-11T02:45:21.791Z"
+    "new:TheDashSupportTeam": "2026-12-11T02:45:21.791Z",
+    "flip:Dash-APAC-November-December:out:2592096": "2026-12-12T20:15:17.729Z",
+    "flip:BTCBACKPORTSVIJAY_04:out:2592096": "2026-12-12T20:15:17.729Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 7,
-  "updated": "2026-12-12T19:45:17.658Z",
+  "lastPassingCount": 5,
+  "updated": "2026-12-12T20:15:17.729Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
