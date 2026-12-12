@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.6 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.7 "The Architect"
+
+**New in v2.16.7 (12 Dec 2026):** Her governance tool's short lines carry payments left. A list too long for every whole line gives the later proposals short lines, and those said "1 DASH/mo" with no count: that is where she read the censorship poll, and she gave it 1 payment. A short line now gives the payments left on any ask paid over months, as a whole line does, and none once the window has ended. Her note on memory said nothing is stored once a chat ends; it now says what "Privacy, plainly" says: the server keeps no copy, the person's browser keeps their chats on the site, and each message goes to the model provider that writes her answer.
 
 **New in v2.16.6 (12 Dec 2026):** She takes a proposal's figures only from her tool. Asked about several proposals, she looks up each one, and one her tool returned no line for gets its DashCentral link and no figures. The v2.16.5 rounds found her giving the censorship poll 1 payment; DashCentral lists 25. Asked what the site records, she names Vercel and calls what it reads the browser, operating system and device type, never a fingerprint. A question on the ballot asks 1 DASH to be paid, and that is separate from the 1 DASH fee every proposal burns to be submitted.
 
