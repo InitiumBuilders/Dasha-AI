@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.7 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.8 "The Architect"
+
+**New in v2.16.8 (12 Dec 2026):** Asked whether what someone types is saved anywhere, she listed four places and called the list exact. "Privacy, plainly" names three more, each taken only when the person chooses: a note on a thumbs-down becomes a public GitHub issue, /ImagineThisDash publishes what they agree to, and /human-support passes their request to the team in Telegram. Her note on memory now names all three.
 
 **New in v2.16.7 (12 Dec 2026):** Her governance tool's short lines carry payments left. A list too long for every whole line gives the later proposals short lines, and those said "1 DASH/mo" with no count: that is where she read the censorship poll, and she gave it 1 payment. A short line now gives the payments left on any ask paid over months, as a whole line does, and none once the window has ended. Her note on memory said nothing is stored once a chat ends; it now says what "Privacy, plainly" says: the server keeps no copy, the person's browser keeps their chats on the site, and each message goes to the model provider that writes her answer.
 
