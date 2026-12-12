@@ -219,8 +219,8 @@
     "release:dashpay/dash:v24.0.6": "2026-12-11T20:12:22.094Z",
     "evolve:v2.16.0": "2026-12-11T20:12:22.094Z"
   },
-  "day": "2026-12-11",
-  "spent": 2,
+  "day": "2026-12-12",
+  "spent": 0,
   "lastKind": "evolve",
   "log": [
     {
@@ -933,5 +933,10 @@
     "arise",
     "clear-eyes-full-heart",
     "thrive"
-  ]
+  ],
+  "tried": {
+    "primary": "2026-12-12T16:10:19.178Z"
+  },
+  "sbSeen": "2592096",
+  "passingSeen": 7
 }
