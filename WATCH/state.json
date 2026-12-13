@@ -6,7 +6,7 @@
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 4
+      "net": 8
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
@@ -261,7 +261,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-13T10:45:18.005Z",
+  "updated": "2026-12-13T11:15:17.819Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
