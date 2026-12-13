@@ -4,6 +4,10 @@
       "passing": false,
       "net": 4
     },
+    "pshenmic-dev-pe-january-2027": {
+      "passing": false,
+      "net": 0
+    },
     "TheDashSupportTeam": {
       "passing": false,
       "net": -31
@@ -247,11 +251,12 @@
     "flip:Dash-APAC-November-December:out:2592096": "2026-12-12T20:15:17.729Z",
     "flip:BTCBACKPORTSVIJAY_04:out:2592096": "2026-12-12T20:15:17.729Z",
     "flip:dash-growth-q4-2026:in:2592096": "2026-12-12T22:45:17.716Z",
-    "new:pshenmic-dev-dash-desktop-january-2027": "2026-12-13T05:15:17.795Z"
+    "new:pshenmic-dev-dash-desktop-january-2027": "2026-12-13T05:15:17.795Z",
+    "new:pshenmic-dev-pe-january-2027": "2026-12-13T07:45:17.748Z"
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-13T07:15:17.748Z",
+  "updated": "2026-12-13T07:45:17.748Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
