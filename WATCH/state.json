@@ -30,7 +30,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": false,
-      "net": 291
+      "net": 295
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -246,7 +246,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-12T23:45:18.465Z",
+  "updated": "2026-12-13T00:15:17.766Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
