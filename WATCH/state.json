@@ -1,5 +1,9 @@
 {
   "seen": {
+    "pshenmic-dev-dashextension-january-2027": {
+      "passing": false,
+      "net": 0
+    },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
       "net": 4
@@ -7,10 +11,6 @@
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
       "net": 8
-    },
-    "pshenmic-dev-dashextension-january-2027": {
-      "passing": false,
-      "net": 0
     },
     "TheDashSupportTeam": {
       "passing": false,
@@ -261,7 +261,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-13T09:45:17.781Z",
+  "updated": "2026-12-13T10:15:17.906Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
