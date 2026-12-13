@@ -2,7 +2,7 @@
   "seen": {
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
-      "net": 0
+      "net": 4
     },
     "TheDashSupportTeam": {
       "passing": false,
@@ -14,7 +14,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 221
+      "net": 229
     },
     "dashmarket": {
       "passing": false,
@@ -251,7 +251,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 6,
-  "updated": "2026-12-13T05:15:17.795Z",
+  "updated": "2026-12-13T05:45:17.702Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -315,6 +315,16 @@
     },
     {
       "t": "2026-12-12T23:15:17.940Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 10,
+      "no": 41,
+      "net": -31,
+      "short": 345,
+      "passing": false
+    },
+    {
+      "t": "2026-12-13T05:45:17.702Z",
       "name": "TheDashSupportTeam",
       "cycle": "2592096",
       "yes": 10,
