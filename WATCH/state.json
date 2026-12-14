@@ -58,7 +58,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -66
+      "net": -50
     },
     "fly-coins": {
       "passing": false,
@@ -70,7 +70,7 @@
     },
     "burn-500-dash": {
       "passing": false,
-      "net": -59
+      "net": -75
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
@@ -267,7 +267,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-14T13:15:17.717Z",
+  "updated": "2026-12-14T13:45:17.861Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -391,6 +391,16 @@
     },
     {
       "t": "2026-12-14T07:15:17.782Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 10,
+      "no": 42,
+      "net": -32,
+      "short": 347,
+      "passing": false
+    },
+    {
+      "t": "2026-12-14T13:45:17.861Z",
       "name": "TheDashSupportTeam",
       "cycle": "2592096",
       "yes": 10,
