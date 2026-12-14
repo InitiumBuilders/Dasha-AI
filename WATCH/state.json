@@ -2,7 +2,7 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 87
+      "net": 89
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
@@ -18,7 +18,7 @@
     },
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -5
+      "net": -22
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
@@ -26,7 +26,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 303
+      "net": 304
     },
     "dashmarket": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 140
+      "net": 141
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -58,11 +58,11 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -52
+      "net": -70
     },
     "fly-coins": {
       "passing": false,
-      "net": 43
+      "net": 26
     },
     "dashcentral-operations4-v2": {
       "passing": false,
@@ -70,7 +70,7 @@
     },
     "burn-500-dash": {
       "passing": false,
-      "net": -52
+      "net": -69
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-14T23:15:17.761Z",
+  "updated": "2026-12-14T23:45:18.056Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -439,6 +439,16 @@
       "no": 45,
       "net": -5,
       "short": 321,
+      "passing": false
+    },
+    {
+      "t": "2026-12-14T23:45:18.056Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 62,
+      "net": -22,
+      "short": 339,
       "passing": false
     }
   ]
