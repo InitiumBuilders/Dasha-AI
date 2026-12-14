@@ -6,7 +6,7 @@
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 74
+      "net": 75
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
@@ -22,7 +22,7 @@
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 127
+      "net": 128
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
@@ -30,7 +30,7 @@
     },
     "dashmarket": {
       "passing": false,
-      "net": 142
+      "net": 143
     },
     "mnowatch-hosting-2027": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 122
+      "net": 123
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -58,7 +58,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -51
+      "net": -52
     },
     "fly-coins": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-14T21:45:17.723Z",
+  "updated": "2026-12-14T22:15:17.776Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
