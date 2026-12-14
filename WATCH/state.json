@@ -2,11 +2,11 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 70
+      "net": 87
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 75
+      "net": 92
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
@@ -14,7 +14,7 @@
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
-      "net": 62
+      "net": 80
     },
     "TheDashSupportTeam": {
       "passing": false,
@@ -26,19 +26,19 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 285
+      "net": 303
     },
     "dashmarket": {
       "passing": false,
-      "net": 143
+      "net": 165
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 284
+      "net": 303
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 123
+      "net": 140
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 347
+      "net": 364
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -54,7 +54,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 205
+      "net": 226
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -66,7 +66,7 @@
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 172
+      "net": 155
     },
     "burn-500-dash": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-14T22:45:17.710Z",
+  "updated": "2026-12-14T23:15:17.761Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
