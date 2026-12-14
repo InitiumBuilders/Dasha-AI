@@ -1,4 +1,6 @@
-# DASHA PROMPT MANIFEST — v2.16.9 "The Architect"
+# DASHA PROMPT MANIFEST — v2.16.10 "The Architect"
+
+**New in v2.16.10 (14 Dec 2026):** The first hours went straight into the ledger (August.Dash, 3 h, self-reported), and asked about them she said every entry links to its message in the team group. Her note on the Pulse now says an entry from `/hours` links to its message, one added to the ledger directly is marked self-reported, and the Pulse leads with the total since the first entry.
 
 **New in v2.16.9 (12 Dec 2026):** Listing a project on Dash Alive costs 0.2 DASH from today (POLICY version 2026-12-12, August's call). Every note that said 2 DASH now says 0.2, and she can explain the change: a request made before keeps its amount, and the page's film still says 2 DASH.
 
