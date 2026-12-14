@@ -2,19 +2,19 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 13
+      "net": 37
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 33
+      "net": 57
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
-      "net": 9
+      "net": 33
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
-      "net": 25
+      "net": 49
     },
     "TheDashSupportTeam": {
       "passing": false,
@@ -26,15 +26,15 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 238
+      "net": 262
     },
     "dashmarket": {
       "passing": false,
-      "net": 66
+      "net": 90
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 236
+      "net": 260
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -78,7 +78,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": false,
-      "net": 304
+      "net": 305
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -267,7 +267,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-14T07:15:17.782Z",
+  "updated": "2026-12-14T07:45:17.958Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
