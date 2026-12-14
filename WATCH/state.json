@@ -2,7 +2,7 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 69
+      "net": 70
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
@@ -10,7 +10,7 @@
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
-      "net": 16
+      "net": 17
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
@@ -22,7 +22,7 @@
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 128
+      "net": 132
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 346
+      "net": 347
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -114,7 +114,7 @@
     },
     "OrchardPay": {
       "passing": false,
-      "net": 289
+      "net": 285
     },
     "Dash-communities-without-censorship": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-14T22:15:17.776Z",
+  "updated": "2026-12-14T22:45:17.710Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
