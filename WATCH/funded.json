@@ -45,7 +45,8 @@
         "dash-growth-marketing-budget",
         "Dash-Italia-Management-2026",
         "mnowatch-hosting-2026",
-        "dash-growth-q4-2026"
+        "dash-growth-q4-2026",
+        "BizDev-HK-China-SG-Thailand-Dec-Feb"
       ]
     }
   },
@@ -345,6 +346,18 @@
         "2592096"
       ],
       "totalPays": 4,
+      "remaining": 3
+    },
+    "BizDev-HK-China-SG-Thailand-Dec-Feb": {
+      "name": "BizDev-HK-China-SG-Thailand-Dec-Feb",
+      "title": "BizDev-HK-China-SNG-Thailand: Dec-26-Feb-27",
+      "owner": "Natali",
+      "ask": 70,
+      "firstSeen": "2026-12-14T08:10:19.960Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 3,
       "remaining": 3
     }
   }
