@@ -1,4 +1,15 @@
 {
- "about": "Logged hours of the Dash Support Team leads. Written by Dasha from /hours in the team Telegram group.",
- "entries": []
+ "about": "Logged hours of the Dash Support Team leads. Dasha writes an entry from /hours in the team Telegram group, linked to its message; an entry logged directly has no link and shows as self-reported.",
+ "entries": [
+  {
+   "id": "direct-20261214-1300-august-dash",
+   "date": "2026-12-14",
+   "who": "August.Dash",
+   "handle": null,
+   "hours": 3,
+   "note": "Office Hours, 1pm to 4PM CST",
+   "link": null,
+   "logged": "2026-12-14T22:33:48.470Z"
+  }
+ ]
 }
