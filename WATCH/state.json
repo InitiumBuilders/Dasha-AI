@@ -2,11 +2,11 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 217
+      "net": 221
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 222
+      "net": 226
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
@@ -14,7 +14,7 @@
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
-      "net": 208
+      "net": 212
     },
     "TheDashSupportTeam": {
       "passing": false,
@@ -25,8 +25,8 @@
       "net": 133
     },
     "DCG-Operations-Dec-26-Mar-27": {
-      "passing": false,
-      "net": 315
+      "passing": true,
+      "net": 319
     },
     "dashmarket": {
       "passing": false,
@@ -267,11 +267,12 @@
     "c72:2592096": "2026-12-14T20:45:17.670Z",
     "flip:Dash-APAC-November-December:in:2592096": "2026-12-14T20:45:17.670Z",
     "new:kwvg-core-oct26": "2026-12-15T13:15:17.808Z",
-    "new:dashcentral-operations4": "2026-12-15T13:15:17.808Z"
+    "new:dashcentral-operations4": "2026-12-15T13:15:17.808Z",
+    "flip:DCG-Operations-Dec-26-Mar-27:in:2592096": "2026-12-15T19:15:17.824Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 7,
-  "updated": "2026-12-15T18:45:17.935Z",
+  "lastPassingCount": 8,
+  "updated": "2026-12-15T19:15:17.824Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -471,6 +472,16 @@
       "no": 84,
       "net": -44,
       "short": 362,
+      "passing": false
+    },
+    {
+      "t": "2026-12-15T19:15:17.824Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 84,
+      "net": -44,
+      "short": 361,
       "passing": false
     }
   ]
