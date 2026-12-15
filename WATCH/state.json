@@ -26,7 +26,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 314
+      "net": 315
     },
     "dashmarket": {
       "passing": false,
@@ -34,7 +34,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 304
+      "net": 305
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -271,7 +271,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-15T13:45:17.861Z",
+  "updated": "2026-12-15T14:15:17.840Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
