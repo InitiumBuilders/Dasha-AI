@@ -46,11 +46,11 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 366
+      "net": 367
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": 44
+      "net": 43
     },
     "c2pool-daemonless-dash": {
       "passing": false,
@@ -271,7 +271,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-15T16:45:17.724Z",
+  "updated": "2026-12-15T17:15:17.888Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
