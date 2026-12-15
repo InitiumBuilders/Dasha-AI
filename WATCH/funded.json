@@ -46,7 +46,8 @@
         "Dash-Italia-Management-2026",
         "mnowatch-hosting-2026",
         "dash-growth-q4-2026",
-        "BizDev-HK-China-SG-Thailand-Dec-Feb"
+        "BizDev-HK-China-SG-Thailand-Dec-Feb",
+        "DCG-Operations-Dec-26-Mar-27"
       ]
     }
   },
@@ -359,6 +360,18 @@
       ],
       "totalPays": 3,
       "remaining": 3
+    },
+    "DCG-Operations-Dec-26-Mar-27": {
+      "name": "DCG-Operations-Dec-26-Mar-27",
+      "title": "Dash Core Group Operations January - April 2027",
+      "owner": "quantumexplorer",
+      "ask": 4832,
+      "firstSeen": "2026-12-15T20:10:20.040Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 4,
+      "remaining": 4
     }
   }
 }
