@@ -114,7 +114,7 @@
     },
     "OrchardPay": {
       "passing": false,
-      "net": 285
+      "net": 281
     },
     "Dash-communities-without-censorship": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-15T01:15:17.702Z",
+  "updated": "2026-12-15T01:45:17.851Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
