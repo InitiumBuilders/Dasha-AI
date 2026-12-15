@@ -60,13 +60,13 @@
       "passing": false,
       "net": -74
     },
-    "fly-coins": {
-      "passing": false,
-      "net": 25
-    },
     "dashcentral-operations4-v2": {
       "passing": false,
       "net": 154
+    },
+    "fly-coins": {
+      "passing": false,
+      "net": 25
     },
     "burn-500-dash": {
       "passing": false,
@@ -272,7 +272,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-15T19:45:17.803Z",
+  "updated": "2026-12-15T20:15:17.775Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
