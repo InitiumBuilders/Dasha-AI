@@ -6,11 +6,11 @@
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 92
+      "net": 93
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
-      "net": 17
+      "net": 34
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
@@ -26,7 +26,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": false,
-      "net": 304
+      "net": 308
     },
     "dashmarket": {
       "passing": false,
@@ -58,7 +58,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -70
+      "net": -74
     },
     "fly-coins": {
       "passing": false,
@@ -74,7 +74,7 @@
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 201
+      "net": 184
     },
     "Dash-APAC-November-December": {
       "passing": true,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-15T00:15:17.814Z",
+  "updated": "2026-12-15T00:45:17.865Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
