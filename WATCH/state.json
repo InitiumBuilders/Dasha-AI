@@ -30,11 +30,11 @@
     },
     "dashmarket": {
       "passing": false,
-      "net": 166
+      "net": 167
     },
     "mnowatch-hosting-2027": {
       "passing": false,
-      "net": 305
+      "net": 306
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -271,7 +271,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 7,
-  "updated": "2026-12-15T17:15:17.888Z",
+  "updated": "2026-12-15T17:45:17.773Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
