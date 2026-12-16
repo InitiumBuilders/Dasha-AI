@@ -50,7 +50,7 @@
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": 42
+      "net": 43
     },
     "c2pool-daemonless-dash": {
       "passing": false,
@@ -272,7 +272,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-16T00:15:17.770Z",
+  "updated": "2026-12-16T00:45:17.373Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
