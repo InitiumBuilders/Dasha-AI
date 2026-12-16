@@ -26,15 +26,15 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 343
+      "net": 344
     },
     "dashmarket": {
       "passing": false,
-      "net": 191
+      "net": 192
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 330
+      "net": 331
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 387
+      "net": 388
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -90,7 +90,7 @@
     },
     "kwvg-core-oct26": {
       "passing": true,
-      "net": 455
+      "net": 456
     },
     "dashcentral-operations4": {
       "passing": false,
@@ -98,7 +98,7 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 478
+      "net": 479
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
@@ -106,7 +106,7 @@
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 283
+      "net": 284
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
@@ -273,7 +273,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 9,
-  "updated": "2026-12-16T05:45:17.900Z",
+  "updated": "2026-12-16T06:15:17.707Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
