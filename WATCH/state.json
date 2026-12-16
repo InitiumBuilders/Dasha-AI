@@ -98,7 +98,7 @@
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 479
+      "net": 477
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
@@ -106,7 +106,7 @@
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 284
+      "net": 282
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
@@ -269,7 +269,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-16T14:15:17.747Z",
+  "updated": "2026-12-16T14:45:17.793Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -509,6 +509,16 @@
       "no": 106,
       "net": -66,
       "short": 383,
+      "passing": false
+    },
+    {
+      "t": "2026-12-16T14:45:17.793Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 106,
+      "net": -66,
+      "short": 384,
       "passing": false
     }
   ]
