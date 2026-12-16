@@ -30,7 +30,7 @@
     },
     "dashmarket": {
       "passing": false,
-      "net": 192
+      "net": 193
     },
     "mnowatch-hosting-2027": {
       "passing": true,
@@ -62,7 +62,7 @@
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 134
+      "net": 135
     },
     "fly-coins": {
       "passing": false,
@@ -270,7 +270,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-16T21:15:18.612Z",
+  "updated": "2026-12-16T21:45:17.707Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
