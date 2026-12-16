@@ -6,7 +6,7 @@
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 249
+      "net": 250
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
@@ -58,7 +58,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -97
+      "net": -98
     },
     "dashcentral-operations4-v2": {
       "passing": false,
@@ -273,7 +273,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 9,
-  "updated": "2026-12-16T02:15:17.743Z",
+  "updated": "2026-12-16T02:45:17.816Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
