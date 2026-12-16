@@ -47,7 +47,8 @@
         "mnowatch-hosting-2026",
         "dash-growth-q4-2026",
         "BizDev-HK-China-SG-Thailand-Dec-Feb",
-        "DCG-Operations-Dec-26-Mar-27"
+        "DCG-Operations-Dec-26-Mar-27",
+        "mnowatch-hosting-2027"
       ]
     }
   },
@@ -372,6 +373,18 @@
       ],
       "totalPays": 4,
       "remaining": 4
+    },
+    "mnowatch-hosting-2027": {
+      "name": "mnowatch-hosting-2027",
+      "title": "mnowatch-hosting-2027",
+      "owner": "lysergic",
+      "ask": 1,
+      "firstSeen": "2026-12-16T08:10:19.985Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 11,
+      "remaining": 11
     }
   }
 }
