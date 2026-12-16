@@ -120,10 +120,6 @@
       "passing": false,
       "net": 155
     },
-    "dash-growth-marketing-budget": {
-      "passing": true,
-      "net": 355
-    },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
       "net": -281
@@ -272,8 +268,8 @@
     "flip:mnowatch-hosting-2027:in:2592096": "2026-12-16T01:45:17.746Z"
   },
   "superblock": "2592096",
-  "lastPassingCount": 9,
-  "updated": "2026-12-16T06:15:17.707Z",
+  "lastPassingCount": 8,
+  "updated": "2026-12-16T06:45:17.791Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
