@@ -54,7 +54,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 251
+      "net": 253
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -70,7 +70,7 @@
     },
     "burn-500-dash": {
       "passing": false,
-      "net": -92
+      "net": -94
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
@@ -78,7 +78,7 @@
     },
     "Dash-APAC-November-December": {
       "passing": true,
-      "net": 331
+      "net": 332
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -270,7 +270,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-17T08:15:17.891Z",
+  "updated": "2026-12-17T08:45:17.773Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
