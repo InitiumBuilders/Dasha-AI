@@ -6,11 +6,11 @@
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 277
+      "net": 281
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
-      "net": 196
+      "net": 204
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
@@ -18,11 +18,11 @@
     },
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -68
+      "net": -72
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 131
+      "net": 130
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
@@ -34,7 +34,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 353
+      "net": 357
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
@@ -270,7 +270,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-17T13:15:17.757Z",
+  "updated": "2026-12-17T13:45:17.762Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -560,6 +560,16 @@
       "no": 108,
       "net": -68,
       "short": 386,
+      "passing": false
+    },
+    {
+      "t": "2026-12-17T13:45:17.762Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 112,
+      "net": -72,
+      "short": 390,
       "passing": false
     }
   ]
