@@ -50,7 +50,9 @@
         "DCG-Operations-Dec-26-Mar-27",
         "mnowatch-hosting-2027",
         "pshenmic-dev-dfo-january-2027",
-        "pshenmic-dev-pe-january-2027"
+        "pshenmic-dev-pe-january-2027",
+        "pshenmic-dev-dash-desktop-january-2027",
+        "dashmarket"
       ]
     }
   },
@@ -411,6 +413,30 @@
       ],
       "totalPays": 1,
       "remaining": 1
+    },
+    "pshenmic-dev-dash-desktop-january-2027": {
+      "name": "pshenmic-dev-dash-desktop-january-2027",
+      "title": "pshenmic.dev Dash Desktop Wallet December 2027",
+      "owner": "pshenmic",
+      "ask": 350,
+      "firstSeen": "2026-12-17T23:10:20.004Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 1,
+      "remaining": 1
+    },
+    "dashmarket": {
+      "name": "dashmarket",
+      "title": "Dash Market - Ageofdoge",
+      "owner": "ericools",
+      "ask": 5,
+      "firstSeen": "2026-12-17T23:10:20.004Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 6,
+      "remaining": 6
     }
   }
 }
