@@ -2,27 +2,27 @@
   "seen": {
     "pshenmic-dev-dfo-january-2027": {
       "passing": false,
-      "net": 284
+      "net": 288
     },
     "pshenmic-dev-pe-january-2027": {
       "passing": false,
-      "net": 290
+      "net": 298
     },
     "pshenmic-dev-dashextension-january-2027": {
       "passing": false,
-      "net": 208
+      "net": 216
     },
     "pshenmic-dev-dash-desktop-january-2027": {
       "passing": false,
-      "net": 264
+      "net": 269
     },
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -72
+      "net": -73
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 122
+      "net": 120
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
@@ -30,7 +30,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 361
+      "net": 370
     },
     "dashmarket": {
       "passing": false,
@@ -54,7 +54,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 261
+      "net": 265
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -270,7 +270,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 8,
-  "updated": "2026-12-17T14:45:17.803Z",
+  "updated": "2026-12-17T15:15:17.806Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -570,6 +570,16 @@
       "no": 112,
       "net": -72,
       "short": 390,
+      "passing": false
+    },
+    {
+      "t": "2026-12-17T15:15:17.806Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 113,
+      "net": -73,
+      "short": 391,
       "passing": false
     }
   ]
