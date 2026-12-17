@@ -48,7 +48,9 @@
         "dash-growth-q4-2026",
         "BizDev-HK-China-SG-Thailand-Dec-Feb",
         "DCG-Operations-Dec-26-Mar-27",
-        "mnowatch-hosting-2027"
+        "mnowatch-hosting-2027",
+        "pshenmic-dev-dfo-january-2027",
+        "pshenmic-dev-pe-january-2027"
       ]
     }
   },
@@ -385,6 +387,30 @@
       ],
       "totalPays": 11,
       "remaining": 11
+    },
+    "pshenmic-dev-dfo-january-2027": {
+      "name": "pshenmic-dev-dfo-january-2027",
+      "title": "pshenmic.dev DFO Operations January 2027",
+      "owner": "pshenmic",
+      "ask": 300,
+      "firstSeen": "2026-12-17T20:10:19.972Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 1,
+      "remaining": 1
+    },
+    "pshenmic-dev-pe-january-2027": {
+      "name": "pshenmic-dev-pe-january-2027",
+      "title": "pshenmic.dev Platform Explorer January 2027",
+      "owner": "pshenmic",
+      "ask": 100,
+      "firstSeen": "2026-12-17T20:10:19.972Z",
+      "cyclesFunded": [
+        "2592096"
+      ],
+      "totalPays": 1,
+      "remaining": 1
     }
   }
 }
