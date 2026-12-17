@@ -30,7 +30,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 376
+      "net": 377
     },
     "dashmarket": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 217
+      "net": 219
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 426
+      "net": 427
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -54,7 +54,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 266
+      "net": 269
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -271,7 +271,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 9,
-  "updated": "2026-12-17T17:15:17.961Z",
+  "updated": "2026-12-17T17:45:18.064Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
