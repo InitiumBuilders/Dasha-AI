@@ -274,7 +274,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 12,
-  "updated": "2026-12-18T20:45:17.891Z",
+  "updated": "2026-12-18T21:15:17.809Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -628,6 +628,16 @@
     },
     {
       "t": "2026-12-18T14:45:17.996Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2592096",
+      "yes": 40,
+      "no": 121,
+      "net": -81,
+      "short": 399,
+      "passing": false
+    },
+    {
+      "t": "2026-12-18T21:15:17.809Z",
       "name": "TheDashSupportTeam",
       "cycle": "2592096",
       "yes": 40,
