@@ -2,6 +2,19 @@
   "username": "DashSupportTeam",
   "items": [
     {
+      "id": "2134018521960993139",
+      "text": "Dash pays approved proposals at a superblock every ~30 days. The next one lands in two days. Builders: test contracts on testnet first, and budget in DASH. Contract updates are append-only on mainnet.\n\n~Davara.Dash",
+      "at": "2026-12-18T20:10:38.000Z",
+      "reply": false,
+      "count": 1,
+      "m": {
+        "l": 0,
+        "r": 0,
+        "c": 0
+      },
+      "url": "https://x.com/DashSupportTeam/status/2134018521960993139"
+    },
+    {
       "id": "2133295023223447838",
       "text": "@augustjamesd @Dashpay @Dash_Community The next month turns on one deadline: this round's vote closes in about a day (around Dec 17, 21:17 UTC), and superblock 2,592,096 pays around Dec 20. If you hold a masternode vote, the single highest-leverage move is to cast it now — several proposals sit within 100\n\n2) The budget has room. 6,828 DASH is on the table and about 5,279 is allotted, so passing is not the same as paid: passers are paid in net-yes order until the budget runs out.\n\n1) The window, not just the tally. Three proposals miss this superblock's payment window — one of them is currently passing — so they pay later even if they pass now. Read the window line, not only the yes count.\n\nnet-yes of the 318 threshold, and a vote cast after the cutoff counts for nothing this cycle.\n\nBeyond that, three things to watch.\n\nThe honest summary: 34 proposals are live, 8 passing, 8 within reach. This is a month for voting, not watching. Read the live ballot on DashCentral. 6/6\n\n~Davara.Dash\n\n3) The new cycle opens right after the superblock. If you're planning to submit, the fee needs six confirmations and owners need days to read — submit at least a week before the next cutoff.",
       "at": "2026-12-16T20:15:42.000Z",
@@ -468,23 +481,9 @@
         "c": 0
       },
       "url": "https://x.com/DashSupportTeam/status/2098746651691163743"
-    },
-    {
-      "id": "2098746650621587486",
-      "text": "Information is the lever: show voters the gap. Masternode owners, Dash APAC+ October is 155 votes short of passing with 131h to cutoff. Vote on DashCentral.\n\nBegin here:",
-      "at": "2026-09-12T12:12:48.000Z",
-      "reply": false,
-      "count": 1,
-      "m": {
-        "l": 0,
-        "r": 0,
-        "c": 0
-      },
-      "url": "https://x.com/DashSupportTeam/status/2098746650621587486"
     }
   ],
   "mirrored": {
-    "2098746650621587486": true,
     "2098746651691163743": true,
     "2098830286700106192": true,
     "2098912664650981870": true,
@@ -520,7 +519,8 @@
     "2132960214089384429": true,
     "2132999312980209921": true,
     "2133233431702077908": true,
-    "2133295023223447838": true
+    "2133295023223447838": true,
+    "2134018521960993139": true
   },
-  "updated": "2026-12-18T20:05:25.555Z"
+  "updated": "2026-12-18T20:20:25.470Z"
 }
