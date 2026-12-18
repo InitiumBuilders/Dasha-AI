@@ -221,7 +221,7 @@
     "nextmove:2026-12-16": "2026-12-16T16:10:58.472Z"
   },
   "day": "2026-12-18",
-  "spent": 0,
+  "spent": 1,
   "lastKind": "nextmove",
   "log": [
     {
@@ -937,8 +937,10 @@
     "thrive"
   ],
   "tried": {
-    "primary": "2026-12-18T16:10:19.112Z"
+    "primary": "2026-12-18T16:10:19.112Z",
+    "fallback": "2026-12-18T20:10:19.163Z"
   },
   "sbSeen": "2592096",
-  "passingSeen": 12
+  "passingSeen": 12,
+  "claimedAt": "2026-12-18T20:10:37.388Z"
 }
