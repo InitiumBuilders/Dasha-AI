@@ -26,7 +26,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 400
+      "net": 402
     },
     "mnowatch-hosting-2027": {
       "passing": true,
@@ -122,19 +122,19 @@
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
-      "net": -281
+      "net": -280
     },
     "Dash-Italia-Management-2026": {
       "passing": true,
-      "net": 556
+      "net": 555
     },
     "mnowatch-hosting-2026": {
       "passing": true,
-      "net": 606
+      "net": 605
     },
     "encointerUBI-mean26": {
       "passing": false,
-      "net": -157
+      "net": -158
     }
   },
   "fired": {
@@ -274,7 +274,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 12,
-  "updated": "2026-12-19T17:15:17.981Z",
+  "updated": "2026-12-19T17:45:17.839Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
