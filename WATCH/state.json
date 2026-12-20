@@ -58,7 +58,7 @@
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -102
+      "net": -106
     },
     "fly-coins": {
       "passing": false,
@@ -94,7 +94,7 @@
     },
     "dashcentral-operations4": {
       "passing": false,
-      "net": 35
+      "net": 39
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
@@ -102,11 +102,11 @@
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
-      "net": 285
+      "net": 289
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 292
+      "net": 296
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
@@ -122,7 +122,7 @@
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
-      "net": -280
+      "net": -284
     },
     "Dash-Italia-Management-2026": {
       "passing": true,
@@ -274,7 +274,7 @@
   },
   "superblock": "2592096",
   "lastPassingCount": 12,
-  "updated": "2026-12-20T15:45:17.751Z",
+  "updated": "2026-12-20T16:15:17.738Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
