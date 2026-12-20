@@ -54,6 +54,19 @@
         "pshenmic-dev-dash-desktop-january-2027",
         "dashmarket"
       ]
+    },
+    "2608712": {
+      "seenAt": "2026-12-20T23:10:20.021Z",
+      "funded": [
+        "DCG-Operations-Dec-26-Mar-27",
+        "mnowatch-hosting-2027",
+        "dashmarket",
+        "BizDev-HK-China-SG-Thailand-Dec-Feb",
+        "kwvg-core-oct26",
+        "DASH-MULTILINGUAL-EXPANSION_Q4",
+        "Dash-Italia-Management-2026",
+        "mnowatch-hosting-2026"
+      ]
     }
   },
   "entries": {
@@ -91,10 +104,11 @@
       "cyclesFunded": [
         "2525632",
         "2542248",
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 12,
-      "remaining": 2
+      "remaining": 1
     },
     "mnowatch-hosting-2026": {
       "name": "mnowatch-hosting-2026",
@@ -105,7 +119,8 @@
       "cyclesFunded": [
         "2525632",
         "2542248",
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 12,
       "remaining": 12
@@ -301,10 +316,11 @@
       "ask": 105,
       "firstSeen": "2026-12-11T20:10:19.809Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 3,
-      "remaining": 2
+      "remaining": 1
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "name": "DASH-MULTILINGUAL-EXPANSION_Q4",
@@ -313,10 +329,11 @@
       "ask": 60,
       "firstSeen": "2026-12-11T20:10:19.809Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 4,
-      "remaining": 3
+      "remaining": 2
     },
     "BTCBACKPORTSVIJAY_04": {
       "name": "BTCBACKPORTSVIJAY_04",
@@ -361,10 +378,11 @@
       "ask": 70,
       "firstSeen": "2026-12-14T08:10:19.960Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 3,
-      "remaining": 3
+      "remaining": 2
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "name": "DCG-Operations-Dec-26-Mar-27",
@@ -373,10 +391,11 @@
       "ask": 4832,
       "firstSeen": "2026-12-15T20:10:20.040Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 4,
-      "remaining": 4
+      "remaining": 3
     },
     "mnowatch-hosting-2027": {
       "name": "mnowatch-hosting-2027",
@@ -385,7 +404,8 @@
       "ask": 1,
       "firstSeen": "2026-12-16T08:10:19.985Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 11,
       "remaining": 11
@@ -433,10 +453,11 @@
       "ask": 5,
       "firstSeen": "2026-12-17T23:10:20.004Z",
       "cyclesFunded": [
-        "2592096"
+        "2592096",
+        "2608712"
       ],
       "totalPays": 6,
-      "remaining": 6
+      "remaining": 5
     }
   }
 }
