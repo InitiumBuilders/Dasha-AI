@@ -222,7 +222,7 @@
     "dashfact": "2026-12-18T20:10:38.572Z",
     "dashfact:2026-12-18": "2026-12-18T20:10:38.572Z"
   },
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "spent": 0,
   "lastKind": "dashfact",
   "log": [
@@ -940,9 +940,8 @@
     "thrive"
   ],
   "tried": {
-    "primary": "2026-12-20T16:10:19.144Z",
-    "fallback": "2026-12-20T20:10:19.347Z"
+    "primary": "2026-12-21T16:10:19.144Z"
   },
-  "sbSeen": "2592096",
-  "passingSeen": 12
+  "sbSeen": "2608712",
+  "passingSeen": 8
 }
