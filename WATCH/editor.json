@@ -219,18 +219,14 @@
     "release:dashpay/dash:v24.0.6": "2026-12-11T20:12:22.094Z",
     "evolve:v2.16.0": "2026-12-11T20:12:22.094Z",
     "nextmove:2026-12-16": "2026-12-16T16:10:58.472Z",
-    "dashfact": "2026-12-18T20:10:38.572Z",
-    "dashfact:2026-12-18": "2026-12-18T20:10:38.572Z"
+    "dashfact": "2026-12-22T20:11:11.727Z",
+    "dashfact:2026-12-18": "2026-12-18T20:10:38.572Z",
+    "dashfact:2026-12-22:2": "2026-12-22T20:11:11.727Z"
   },
   "day": "2026-12-22",
   "spent": 1,
   "lastKind": "dashfact",
   "log": [
-    {
-      "at": "2026-08-15T20:10:35.558Z",
-      "kind": "discussion",
-      "key": "discussion:2026-08-15"
-    },
     {
       "at": "2026-08-16T08:10:34.254Z",
       "kind": "ballot",
@@ -929,6 +925,12 @@
       "kind": "dashfact",
       "key": "dashfact:2026-12-18",
       "door": null
+    },
+    {
+      "at": "2026-12-22T20:11:11.727Z",
+      "kind": "dashfact",
+      "key": "dashfact:2026-12-22:2",
+      "door": null
     }
   ],
   "doorLog": [
@@ -944,6 +946,5 @@
     "fallback": "2026-12-22T20:10:19.177Z"
   },
   "sbSeen": "2608712",
-  "passingSeen": 8,
-  "claimedAt": "2026-12-22T20:11:10.464Z"
+  "passingSeen": 8
 }
