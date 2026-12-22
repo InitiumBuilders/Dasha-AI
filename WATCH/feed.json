@@ -2,6 +2,19 @@
   "username": "DashSupportTeam",
   "items": [
     {
+      "id": "2135468212506538238",
+      "text": "Dash governance fact: passing the net-10% threshold isn't a guarantee. Proposals are paid by net-vote margin until the monthly budget runs out. This round, 5,134 DASH is allotted to 8 passing proposals. The vote is open now.\n\n~Davara.Dash",
+      "at": "2026-12-22T20:11:11.000Z",
+      "reply": false,
+      "count": 1,
+      "m": {
+        "l": 0,
+        "r": 0,
+        "c": 0
+      },
+      "url": "https://x.com/DashSupportTeam/status/2135468212506538238"
+    },
+    {
       "id": "2134018521960993139",
       "text": "Dash pays approved proposals at a superblock every ~30 days. The next one lands in two days. Builders: test contracts on testnet first, and budget in DASH. Contract updates are append-only on mainnet.\n\n~Davara.Dash",
       "at": "2026-12-18T20:10:38.000Z",
@@ -99,7 +112,7 @@
       "reply": false,
       "count": 10,
       "m": {
-        "l": 2,
+        "l": 1,
         "r": 0,
         "c": 1
       },
@@ -165,7 +178,7 @@
       "count": 5,
       "m": {
         "l": 1,
-        "r": 1,
+        "r": 0,
         "c": 1
       },
       "url": "https://x.com/DashSupportTeam/status/2132568910033539125"
@@ -468,23 +481,9 @@
         "c": 1
       },
       "url": "https://x.com/DashSupportTeam/status/2098830286700106192"
-    },
-    {
-      "id": "2098746651691163743",
-      "text": "Dash network, right now:\n\n• block 2,554,667\n• 11,080 transactions in 24h\n• 21 in the mempool\n\nInstantSend settles in about a second, fees under a cent. Throughput, never price.\n\nThe living database:",
-      "at": "2026-09-12T12:12:49.000Z",
-      "reply": false,
-      "count": 1,
-      "m": {
-        "l": 0,
-        "r": 0,
-        "c": 0
-      },
-      "url": "https://x.com/DashSupportTeam/status/2098746651691163743"
     }
   ],
   "mirrored": {
-    "2098746651691163743": true,
     "2098830286700106192": true,
     "2098912664650981870": true,
     "2099048171095650326": true,
@@ -520,7 +519,8 @@
     "2132999312980209921": true,
     "2133233431702077908": true,
     "2133295023223447838": true,
-    "2134018521960993139": true
+    "2134018521960993139": true,
+    "2135468212506538238": true
   },
-  "updated": "2026-12-22T20:05:25.521Z"
+  "updated": "2026-12-22T20:20:25.463Z"
 }
