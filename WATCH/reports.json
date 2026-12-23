@@ -373,5 +373,83 @@
    }
   }
  ],
- "pass": null
+ "pass": {
+  "started": "2026-12-23T12:15:19.025Z",
+  "done": {
+   "aaf6cfcd97980be7a7483859c24aaa01b1bdcd12e045ca3db9bc7c69835766ec": {
+    "name": "pshenmic-dev-dashextension-january-2027",
+    "page": "https://www.dashcentral.org/p/pshenmic-dev-dashextension-january-2027",
+    "added": "2026-12-13",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "ce61b32e5216ece2cef53f665fe92964e64536569fdf3dcf75c657d1fdf27273": {
+    "name": "TheDashSupportTeam",
+    "page": "https://www.dashcentral.org/p/TheDashSupportTeam",
+    "added": "2026-12-11",
+    "posts": 1,
+    "latest": {
+     "day": "2026-12-17",
+     "url": "https://www.dashcentral.org/p/TheDashSupportTeam?comment=15fab9d534f2e7825072e228610d05de#comments"
+    },
+    "link": {
+     "label": "Forum thread",
+     "url": "https://www.dash.org/forum/threads/the-dashsupport-team-a-team-community-run-dash-builder-support-service.69656/",
+     "day": "2026-12-11",
+     "where": "proposal"
+    },
+    "ours": true
+   },
+   "cafde5fce3a51b4f8b2ebc7883786a69cde5daef2310a20b1ee1c52a1bd707af": {
+    "name": "Dash-Crowdinvest-Fund-Dash-Builders",
+    "page": "https://www.dashcentral.org/p/Dash-Crowdinvest-Fund-Dash-Builders",
+    "added": "2026-12-08",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "ba83a9f3ba2c81d407bd8874c7ef0eaa857de661958b05fe2be12400c268664b": {
+    "name": "DCG-Operations-Dec-26-Mar-27",
+    "page": "https://www.dashcentral.org/p/DCG-Operations-Dec-26-Mar-27",
+    "added": "2026-12-08",
+    "posts": 2,
+    "latest": {
+     "day": "2026-12-12",
+     "url": "https://www.dashcentral.org/p/DCG-Operations-Dec-26-Mar-27?comment=f092c48808de6a6cd7e872d3c7beab93#comments"
+    },
+    "link": {
+     "label": "GitHub",
+     "url": "https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md",
+     "day": "2026-12-08",
+     "where": "post"
+    }
+   },
+   "afcde8ec3427a031e6742a8b05c03ead0e650e20b2e21a1de91798d12846a1c9": {
+    "name": "mnowatch-hosting-2027",
+    "page": "https://www.dashcentral.org/p/mnowatch-hosting-2027",
+    "added": "2026-12-06",
+    "posts": 0,
+    "latest": null,
+    "link": {
+     "label": "Linked proposal",
+     "url": "https://www.dashcentral.org/p/mnowatch-hosting-2026",
+     "day": "2026-12-06",
+     "where": "proposal"
+    }
+   },
+   "b98153f4af7ed8ba8422621554925a91ad2edcf1229de0fd115cb7c0d51ee4ca": {
+    "name": "dashmarket",
+    "page": "https://www.dashcentral.org/p/dashmarket",
+    "added": "2026-12-07",
+    "posts": 1,
+    "latest": {
+     "day": "2026-12-12",
+     "url": "https://www.dashcentral.org/p/dashmarket?comment=ccd38a40e567b0d17cce7dd575b9210c#comments"
+    },
+    "link": null
+   }
+  },
+  "miss": {}
+ }
 }
