@@ -26,7 +26,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 264
+      "net": 268
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -259,7 +259,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-23T12:15:17.804Z",
+  "updated": "2026-12-23T12:45:17.478Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -793,6 +793,16 @@
     },
     {
       "t": "2026-12-23T06:15:17.945Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2608712",
+      "yes": 40,
+      "no": 121,
+      "net": -81,
+      "short": 401,
+      "passing": false
+    },
+    {
+      "t": "2026-12-23T12:45:17.478Z",
       "name": "TheDashSupportTeam",
       "cycle": "2608712",
       "yes": 40,
