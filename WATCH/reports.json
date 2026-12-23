@@ -590,6 +590,73 @@
      "day": "2026-10-13",
      "where": "proposal"
     }
+   },
+   "e7d9d690cd7b4db2872ecff329b7d665d00fb68f5742bfc98ed98b4c1e0e7f03": {
+    "name": "kwvg-core-oct26",
+    "page": "https://www.dashcentral.org/p/kwvg-core-oct26",
+    "added": "2026-10-05",
+    "posts": 0,
+    "latest": null,
+    "link": {
+     "label": "Linked proposal",
+     "url": "https://www.dashcentral.org/p/kwvg-core-dev-nov24",
+     "day": "2026-10-05",
+     "where": "proposal"
+    }
+   },
+   "42e96906eab2a7192c2cab20643e7010f8918c4f813e37a7d8e10489f8ad536b": {
+    "name": "dashcentral-operations4",
+    "page": "https://www.dashcentral.org/p/dashcentral-operations4",
+    "added": "2026-09-19",
+    "posts": 3,
+    "latest": {
+     "day": "2026-11-19",
+     "url": "https://www.dashcentral.org/p/dashcentral-operations4?comment=7a31cdab50d06ec0cf30c0ca8937a353#comments"
+    },
+    "link": null
+   },
+   "a4cf6159531157f926b77938bcf6603b8b93e1ce890ada6740d35e279946c4bf": {
+    "name": "DASH-MULTILINGUAL-EXPANSION_Q4",
+    "page": "https://www.dashcentral.org/p/DASH-MULTILINGUAL-EXPANSION_Q4",
+    "added": "2026-09-12",
+    "posts": 2,
+    "latest": {
+     "day": "2026-11-13",
+     "url": "https://www.dashcentral.org/p/DASH-MULTILINGUAL-EXPANSION_Q4?comment=e46ea829e8151f90f23a35e1ea7e6bb2#comments"
+    },
+    "link": null
+   },
+   "a5465cdb6caf234cc9b8b776b1e3b60f319367504527e80a669bf41811419901": {
+    "name": "Dash-Pay-name-registration-rules",
+    "page": "https://www.dashcentral.org/p/Dash-Pay-name-registration-rules",
+    "added": "2026-09-09",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "d784b13a4fa55e8e1e5f6a0271db412fda5f4407221349fd1a6d1498dfad6a96": {
+    "name": "dash-growth-q4-2026",
+    "page": "https://www.dashcentral.org/p/dash-growth-q4-2026",
+    "added": "2026-09-01",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "a3b0b14b217b81207b06a3b20487139cda8077314818dd65526899778d2c4621": {
+    "name": "BTCBACKPORTSVIJAY_04",
+    "page": "https://www.dashcentral.org/p/BTCBACKPORTSVIJAY_04",
+    "added": "2026-08-26",
+    "posts": 13,
+    "latest": {
+     "day": "2026-11-15",
+     "url": "https://www.dashcentral.org/p/BTCBACKPORTSVIJAY_04?comment=59e157378d9a8b8944be264181577e22#comments"
+    },
+    "link": {
+     "label": "Forum thread",
+     "url": "https://www.dash.org/forum/threads/five-years-of-keeping-dash-aligned-with-bitcoin-%E2%80%94-notes-from-a-backporter.69588/",
+     "day": "2026-10-07",
+     "where": "post"
+    }
    }
   },
   "miss": {}
