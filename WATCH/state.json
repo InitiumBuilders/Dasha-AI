@@ -10,23 +10,23 @@
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 131
+      "net": 143
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 402
+      "net": 414
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 394
+      "net": 406
     },
     "dashmarket": {
       "passing": true,
-      "net": 329
+      "net": 341
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 272
+      "net": 284
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -34,7 +34,7 @@
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 440
+      "net": 452
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
@@ -42,7 +42,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 282
+      "net": 294
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -54,7 +54,7 @@
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 154
+      "net": 166
     },
     "burn-500-dash": {
       "passing": false,
@@ -259,7 +259,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-24T18:45:17.894Z",
+  "updated": "2026-12-24T19:15:17.806Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -849,6 +849,16 @@
       "no": 121,
       "net": -81,
       "short": 402,
+      "passing": false
+    },
+    {
+      "t": "2026-12-24T19:15:17.806Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2608712",
+      "yes": 40,
+      "no": 121,
+      "net": -81,
+      "short": 403,
       "passing": false
     }
   ]
