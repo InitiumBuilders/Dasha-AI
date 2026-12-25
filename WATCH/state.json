@@ -18,7 +18,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 410
+      "net": 412
     },
     "dashmarket": {
       "passing": true,
@@ -259,7 +259,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-25T00:45:17.839Z",
+  "updated": "2026-12-25T01:15:17.713Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
