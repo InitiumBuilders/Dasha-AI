@@ -448,6 +448,75 @@
      "url": "https://www.dashcentral.org/p/dashmarket?comment=ccd38a40e567b0d17cce7dd575b9210c#comments"
     },
     "link": null
+   },
+   "21aa41a2ec1f05f925409b7609c6dc2b5167b2e9b111d9630e8c9b778c604920": {
+    "name": "BD-Startups-for-Dash-Platform-and-Events",
+    "page": "https://www.dashcentral.org/p/BD-Startups-for-Dash-Platform-and-Events",
+    "added": "2026-12-06",
+    "posts": 0,
+    "latest": null,
+    "link": {
+     "label": "Linked proposal",
+     "url": "https://www.dashcentral.org/p/Dash-Crowdinvest-Fund-Dash-Builders",
+     "day": "2026-12-06",
+     "where": "proposal"
+    }
+   },
+   "3d4d92edbae69e71a387b1e150a0cb8c120242f695c8817e560002975aa09251": {
+    "name": "1-DSHSTL-FieldSales_EfficiencyEngine",
+    "page": "https://www.dashcentral.org/p/1-DSHSTL-FieldSales_EfficiencyEngine",
+    "added": "2026-12-05",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "1b1737995a94ff675e013406ca239846b070394e7949f4ad620f307fbf71cc6f": {
+    "name": "BizDev-HK-China-SG-Thailand-Dec-Feb",
+    "page": "https://www.dashcentral.org/p/BizDev-HK-China-SG-Thailand-Dec-Feb",
+    "added": "2026-12-02",
+    "posts": 0,
+    "latest": null,
+    "link": null
+   },
+   "6a7714cca316ce749d5ab29bf2a8973a33aec94394cd3c2f1c33aaf297d692ba": {
+    "name": "Ulput_evolite_nft_marketplace_Dec_Jan",
+    "page": "https://www.dashcentral.org/p/Ulput_evolite_nft_marketplace_Dec_Jan",
+    "added": "2026-11-29",
+    "posts": 3,
+    "latest": {
+     "day": "2026-12-18",
+     "url": "https://www.dashcentral.org/p/Ulput_evolite_nft_marketplace_Dec_Jan?comment=19fa6751160f3d55ae8a4d56fa2c3276#comments"
+    },
+    "link": null
+   },
+   "fef748433af0d10120a4033f1e8edf2146b95d19d97fa63d47a71f556349342d": {
+    "name": "c2pool-daemonless-dash",
+    "page": "https://www.dashcentral.org/p/c2pool-daemonless-dash",
+    "added": "2026-11-23",
+    "posts": 0,
+    "latest": null,
+    "link": {
+     "label": "Forum thread",
+     "url": "https://www.dash.org/forum/threads/c2pool-c-p2pool-rebirth-for-dash-%E2%80%94-finalizing-the-embedded-daemon-less-node-anthropic-oss-grant-matched.69511/post-256422",
+     "day": "2026-11-23",
+     "where": "proposal"
+    }
+   },
+   "b31d1a918ff87871140a2fe877370c956ca690777db9dfb8da9b7df4bfb3e72b": {
+    "name": "DashEVM-Smart-Contract-Sidechain",
+    "page": "https://www.dashcentral.org/p/DashEVM-Smart-Contract-Sidechain",
+    "added": "2026-11-22",
+    "posts": 8,
+    "latest": {
+     "day": "2026-12-05",
+     "url": "https://www.dashcentral.org/p/DashEVM-Smart-Contract-Sidechain?comment=7b9b98db48dc3fc76463ca0f226c17b1#comments"
+    },
+    "link": {
+     "label": "dash.org",
+     "url": "https://www.dash.org/roadmap/",
+     "day": "2026-11-22",
+     "where": "post"
+    }
    }
   },
   "miss": {}
