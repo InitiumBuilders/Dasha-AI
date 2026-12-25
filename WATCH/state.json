@@ -14,7 +14,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 415
+      "net": 420
     },
     "mnowatch-hosting-2027": {
       "passing": true,
@@ -259,7 +259,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-25T02:45:17.906Z",
+  "updated": "2026-12-25T03:15:17.698Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
