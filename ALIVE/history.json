@@ -1919,6 +1919,21 @@
           "advises": 0
         }
       ]
+    },
+    "2026-12-25": {
+      "poolDuffs": 0,
+      "reserveReceivedSat": 86017589,
+      "usd": 29.91,
+      "projects": [
+        {
+          "id": "p0-dashsupport",
+          "aligned": 5,
+          "forVotes": 0,
+          "againstVotes": 0,
+          "raisedDuffs": 0,
+          "advises": 0
+        }
+      ]
     }
   }
 }
