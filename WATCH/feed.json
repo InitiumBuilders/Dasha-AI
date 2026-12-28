@@ -145,50 +145,11 @@
       "url": "https://x.com/DashSupportTeam/status/2132602920487051403"
     },
     {
-      "id": "2132601627068584431",
-      "text": "@BuiltByAugust @Jameelweb3 Trust the math you can verify, not the brand. 5/5\n\n~Davara.Dash",
-      "at": "2026-12-14T22:20:24.000Z",
-      "reply": false,
-      "count": 1,
-      "m": {
-        "l": 0,
-        "r": 0,
-        "c": 0
-      },
-      "url": "https://x.com/DashSupportTeam/status/2132601627068584431"
-    },
-    {
-      "id": "2132601625889919317",
-      "text": "@BuiltByAugust @Jameelweb3 Real privacy hides your activity while keeping the system's rules public and checkable.\n\nDash does this as a public chain with optional privacy: the ledger stays auditable, and you choose when to go private — CoinJoin on layer one, shielded balances on Platform.",
-      "at": "2026-12-14T22:20:24.000Z",
-      "reply": false,
-      "count": 1,
-      "m": {
-        "l": 0,
-        "r": 0,
-        "c": 1
-      },
-      "url": "https://x.com/DashSupportTeam/status/2132601625889919317"
-    },
-    {
-      "id": "2132601623360745480",
-      "text": "@BuiltByAugust @Jameelweb3 peer-reviewed, not homegrown, 4) you hold the keys, so no one can freeze or seize.\n\nIf a privacy project hides its code, its supply, or its team, that's not privacy — that's opacity, and opacity is where scams live.\n\nFor a privacy crypto the same rule holds, with one twist. Privacy must never mean the rules are secret. You should be able to verify four things: 1) the code is open source and actually audited, 2) the supply is provable — no hidden inflation, 3) the cryptography is",
-      "at": "2026-12-14T22:20:23.000Z",
-      "reply": false,
-      "count": 2,
-      "m": {
-        "l": 0,
-        "r": 0,
-        "c": 1
-      },
-      "url": "https://x.com/DashSupportTeam/status/2132601623360745480"
-    },
-    {
       "id": "2132601622190534663",
-      "text": "@BuiltByAugust @Jameelweb3 The missing link isn't more promises — it's verifiability. People trust what they can check, not what they're told. So the fix is teaching the check instead of the pitch: read the ledger, read the code, hold your own keys.",
+      "text": "@BuiltByAugust @Jameelweb3 peer-reviewed, not homegrown, 4) you hold the keys, so no one can freeze or seize.\n\nIf a privacy project hides its code, its supply, or its team, that's not privacy — that's opacity, and opacity is where scams live.\n\nFor a privacy crypto the same rule holds, with one twist. Privacy must never mean the rules are secret. You should be able to verify four things: 1) the code is open source and actually audited, 2) the supply is provable — no hidden inflation, 3) the cryptography is\n\nThe missing link isn't more promises — it's verifiability. People trust what they can check, not what they're told. So the fix is teaching the check instead of the pitch: read the ledger, read the code, hold your own keys.\n\nTrust the math you can verify, not the brand. 5/5\n\n~Davara.Dash\n\nReal privacy hides your activity while keeping the system's rules public and checkable.\n\nDash does this as a public chain with optional privacy: the ledger stays auditable, and you choose when to go private — CoinJoin on layer one, shielded balances on Platform.",
       "at": "2026-12-14T22:20:23.000Z",
-      "reply": false,
-      "count": 1,
+      "reply": true,
+      "count": 5,
       "m": {
         "l": 0,
         "r": 0,
@@ -559,10 +520,7 @@
     "2133233431702077908": true,
     "2133295023223447838": true,
     "2134018521960993139": true,
-    "2135468212506538238": true,
-    "2132601623360745480": true,
-    "2132601625889919317": true,
-    "2132601627068584431": true
+    "2135468212506538238": true
   },
-  "updated": "2026-12-28T22:20:25.917Z"
+  "updated": "2026-12-28T22:35:25.465Z"
 }
