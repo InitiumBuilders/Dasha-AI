@@ -2,31 +2,31 @@
   "seen": {
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -80
+      "net": -76
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 142
+      "net": 146
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 420
+      "net": 424
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 412
+      "net": 416
     },
     "dashmarket": {
       "passing": true,
-      "net": 340
+      "net": 344
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 283
+      "net": 287
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -109
+      "net": -113
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
@@ -38,7 +38,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 294
+      "net": 298
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -46,7 +46,7 @@
     },
     "fly-coins": {
       "passing": false,
-      "net": -26
+      "net": -22
     },
     "dashcentral-operations4-v2": {
       "passing": false,
@@ -98,7 +98,7 @@
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 156
+      "net": 160
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
@@ -110,7 +110,7 @@
     },
     "mnowatch-hosting-2026": {
       "passing": true,
-      "net": 604
+      "net": 608
     },
     "encointerUBI-mean26": {
       "passing": false,
@@ -255,7 +255,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-30T11:45:17.819Z",
+  "updated": "2026-12-30T12:15:17.774Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -1075,6 +1075,16 @@
       "no": 120,
       "net": -80,
       "short": 408,
+      "passing": false
+    },
+    {
+      "t": "2026-12-30T12:15:17.774Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2608712",
+      "yes": 44,
+      "no": 120,
+      "net": -76,
+      "short": 404,
       "passing": false
     }
   ]
