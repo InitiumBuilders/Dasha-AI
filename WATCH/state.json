@@ -14,7 +14,7 @@
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 416
+      "net": 412
     },
     "dashmarket": {
       "passing": true,
@@ -22,7 +22,7 @@
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 287
+      "net": 283
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -94,11 +94,11 @@
     },
     "OrchardPay": {
       "passing": false,
-      "net": 262
+      "net": 258
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 160
+      "net": 156
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
@@ -110,7 +110,7 @@
     },
     "mnowatch-hosting-2026": {
       "passing": true,
-      "net": 608
+      "net": 604
     },
     "encointerUBI-mean26": {
       "passing": false,
@@ -255,7 +255,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-30T14:45:17.813Z",
+  "updated": "2026-12-30T15:15:17.753Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
