@@ -10,7 +10,7 @@
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 424
+      "net": 428
     },
     "mnowatch-hosting-2027": {
       "passing": true,
@@ -18,11 +18,11 @@
     },
     "dashmarket": {
       "passing": true,
-      "net": 344
+      "net": 348
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 283
+      "net": 287
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
@@ -38,7 +38,7 @@
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 298
+      "net": 302
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
@@ -255,7 +255,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-30T21:45:17.994Z",
+  "updated": "2026-12-30T22:15:17.695Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
