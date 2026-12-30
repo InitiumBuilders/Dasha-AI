@@ -2,7 +2,7 @@
   "seen": {
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -76
+      "net": -77
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
@@ -255,7 +255,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-30T16:15:17.791Z",
+  "updated": "2026-12-30T16:45:17.860Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -1085,6 +1085,16 @@
       "no": 120,
       "net": -76,
       "short": 404,
+      "passing": false
+    },
+    {
+      "t": "2026-12-30T16:45:17.860Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2608712",
+      "yes": 44,
+      "no": 121,
+      "net": -77,
+      "short": 406,
       "passing": false
     }
   ]
