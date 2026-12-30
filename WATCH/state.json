@@ -2,63 +2,63 @@
   "seen": {
     "TheDashSupportTeam": {
       "passing": false,
-      "net": -81
+      "net": -80
     },
     "Dash-Crowdinvest-Fund-Dash-Builders": {
       "passing": false,
-      "net": 143
+      "net": 142
     },
     "DCG-Operations-Dec-26-Mar-27": {
       "passing": true,
-      "net": 421
+      "net": 420
     },
     "mnowatch-hosting-2027": {
       "passing": true,
-      "net": 413
+      "net": 412
     },
     "dashmarket": {
       "passing": true,
-      "net": 341
+      "net": 340
     },
     "BD-Startups-for-Dash-Platform-and-Events": {
       "passing": false,
-      "net": 284
+      "net": 283
     },
     "1-DSHSTL-FieldSales_EfficiencyEngine": {
       "passing": false,
-      "net": -110
+      "net": -109
     },
     "BizDev-HK-China-SG-Thailand-Dec-Feb": {
       "passing": true,
-      "net": 452
+      "net": 453
     },
     "Ulput_evolite_nft_marketplace_Dec_Jan": {
       "passing": false,
-      "net": 51
+      "net": 52
     },
     "c2pool-daemonless-dash": {
       "passing": false,
-      "net": 293
+      "net": 294
     },
     "DashEVM-Smart-Contract-Sidechain": {
       "passing": false,
-      "net": -106
+      "net": -105
     },
     "fly-coins": {
       "passing": false,
-      "net": -27
+      "net": -26
     },
     "dashcentral-operations4-v2": {
       "passing": false,
-      "net": 166
+      "net": 167
     },
     "burn-500-dash": {
       "passing": false,
-      "net": -101
+      "net": -100
     },
     "Dash-Music-MVP-Application-Developing": {
       "passing": false,
-      "net": 174
+      "net": 173
     },
     "Optional-Content-Control": {
       "passing": false,
@@ -66,55 +66,55 @@
     },
     "dash-intents": {
       "passing": false,
-      "net": 189
+      "net": 190
     },
     "kwvg-core-oct26": {
       "passing": true,
-      "net": 469
+      "net": 468
     },
     "dashcentral-operations4": {
       "passing": false,
-      "net": 39
+      "net": 40
     },
     "DASH-MULTILINGUAL-EXPANSION_Q4": {
       "passing": true,
-      "net": 461
+      "net": 460
     },
     "Dash-Pay-name-registration-rules": {
       "passing": false,
-      "net": 289
+      "net": 288
     },
     "dash-growth-q4-2026": {
       "passing": false,
-      "net": 296
+      "net": 297
     },
     "BTCBACKPORTSVIJAY_04": {
       "passing": false,
-      "net": 228
+      "net": 229
     },
     "OrchardPay": {
       "passing": false,
-      "net": 261
+      "net": 262
     },
     "Dash-communities-without-censorship": {
       "passing": false,
-      "net": 155
+      "net": 156
     },
     "GEG-PPP-30M-Film-On-Chain": {
       "passing": false,
-      "net": -284
+      "net": -283
     },
     "Dash-Italia-Management-2026": {
       "passing": true,
-      "net": 555
+      "net": 556
     },
     "mnowatch-hosting-2026": {
       "passing": true,
-      "net": 605
+      "net": 604
     },
     "encointerUBI-mean26": {
       "passing": false,
-      "net": -158
+      "net": -157
     }
   },
   "fired": {
@@ -255,7 +255,7 @@
   },
   "superblock": "2608712",
   "lastPassingCount": 8,
-  "updated": "2026-12-30T07:45:17.713Z",
+  "updated": "2026-12-30T08:15:17.817Z",
   "ours": [
     {
       "t": "2026-12-11T20:45:17.775Z",
@@ -1065,6 +1065,16 @@
       "no": 121,
       "net": -81,
       "short": 409,
+      "passing": false
+    },
+    {
+      "t": "2026-12-30T08:15:17.817Z",
+      "name": "TheDashSupportTeam",
+      "cycle": "2608712",
+      "yes": 40,
+      "no": 120,
+      "net": -80,
+      "short": 408,
       "passing": false
     }
   ]
