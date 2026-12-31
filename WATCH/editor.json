@@ -224,7 +224,7 @@
     "dashfact:2026-12-22:2": "2026-12-22T20:11:11.727Z"
   },
   "day": "2026-12-31",
-  "spent": 1,
+  "spent": 0,
   "lastKind": "dashfact",
   "log": [
     {
@@ -945,6 +945,5 @@
     "primary": "2026-12-31T16:10:19.226Z"
   },
   "sbSeen": "2608712",
-  "passingSeen": 7,
-  "claimedAt": "2026-12-31T16:10:40.243Z"
+  "passingSeen": 7
 }
